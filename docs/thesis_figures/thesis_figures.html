@@ -1428,6 +1428,271 @@ footer { font-size: 13.5px; color: var(--muted); }
     </article>
   </section>
   <!-- ch5:end -->
+  <!-- ch6:start -->
+  <section class="chap" aria-labelledby="ch6">
+    <h2 id="ch6">Chapter 6 · Evaluation</h2>
+
+    <article class="plate" id="table-6-1">
+      <div class="meta">
+        <span class="num">Table 6.1</span><span class="chip drawn">Drawn</span><span>Section 6.2, RQ1</span>
+        <div class="actions"><button type="button" data-copy-table="t61">Copy table</button><button type="button" data-copy-cap="ct61" data-flash="t61">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct61"><b>Table 6.1:</b> What adding the third source, a receiver health feed, changed in the system, and how long it took. Source: author.</div>
+        <div class="tscroll"><table class="acad wide grid" id="t61">
+<thead><tr><th>What changed</th><th>Files</th><th>Lines added</th><th>Lines removed</th></tr></thead>
+<tbody>
+<tr><td class="work">New code: the feed's generator and its adapter</td><td>2</td><td>112</td><td>0</td></tr>
+<tr><td class="work">Existing code: the list of record types the system knows</td><td>1</td><td>17</td><td>1</td></tr>
+<tr><td class="work">New tests</td><td>1</td><td>519</td><td>0</td></tr>
+<tr><td class="work">Ingest, validation, pseudonymisation, storage, schema, detection, API, screens</td><td style="background:#e3eefb"><b>0</b></td><td>—</td><td>—</td></tr>
+<tr class="tsec"><td colspan="4">Time</td></tr>
+<tr><td class="work">Active time, waits for review removed</td><td colspan="3">17 min 14 s, of which about 7 min was the test suite running</td></tr>
+<tr><td class="work">Database migration needed</td><td colspan="3">None</td></tr>
+<tr><td class="work">Detection results and the Operational Picture, with and without the feed</td><td colspan="3">Identical</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">From the git history and the timed record of the work; the failure conditions were written down before any code. The shaded zero is the result RQ1 turns on. The minutes are a lower bound: the work was done by someone who knew the code.</p>
+      <p class="flash" aria-live="polite" data-flash="t61"></p>
+    </article>
+    <article class="plate" id="table-6-2">
+      <div class="meta">
+        <span class="num">Table 6.2</span><span class="chip drawn">Drawn</span><span>Section 6.3, RQ2</span>
+        <div class="actions"><button type="button" data-copy-table="t62">Copy table</button><button type="button" data-copy-cap="ct62" data-flash="t62">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct62"><b>Table 6.2:</b> What was staged against what the system concluded, over 300 runs, with the false-alarm rates and the delay to a correct conclusion. Source: author.</div>
+        <div class="tscroll"><table class="acad wide grid" id="t62">
+<thead><tr><th>Staged (60 runs each)</th><th>Receiver broken</th><th>Interference</th><th>Not hearing aircraft</th><th>Nothing reported</th><th>Median delay (range)</th></tr></thead>
+<tbody>
+<tr><td class="work">One broken receiver</td><td style="background:#e3eefb"><b>60</b></td><td>·</td><td>no rule</td><td>·</td><td>10 s (10–90 s)</td></tr>
+<tr><td class="work">Mixed evidence</td><td style="background:#e3eefb"><b>60</b></td><td>·</td><td>no rule</td><td>·</td><td>10 s (10–90 s)</td></tr>
+<tr><td class="work">Interference</td><td>·</td><td style="background:#e3eefb"><b>60</b></td><td>no rule</td><td>·</td><td>20 s (10–90 s)</td></tr>
+<tr><td class="work">Quiet baseline (in-sample)</td><td>·</td><td>·</td><td>no rule</td><td style="background:#e3eefb"><b>60</b></td><td>—</td></tr>
+<tr><td class="work">Coverage gap (out-of-sample)</td><td>·</td><td>·</td><td>no rule</td><td style="background:#e3eefb"><b>60</b></td><td>—</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">From <code>detection_metrics.log</code>. Precision: 120 of 120 runs called a broken receiver and 60 of 60 called interference were right. False alarms: 0 of 60 quiet runs and 0 of 60 coverage-gap runs; the quiet runs are among the 100 the baseline was built from, so the coverage-gap figure is the out-of-sample one. Mixed evidence is scored as a broken receiver by design. Delay is simulated time, quantised to 10 s.</p>
+      <p class="flash" aria-live="polite" data-flash="t62"></p>
+    </article>
+    <article class="plate" id="figure-6-1">
+      <div class="meta">
+        <span class="num">Figure 6.1</span><span class="chip drawn">Drawn</span><span>Section 6.3, RQ2</span>
+        <div class="actions"><button type="button" data-copy-svg="f61">Copy SVG</button><button type="button" data-copy-cap="c61" data-flash="f61">Copy caption</button></div>
+      </div>
+      <figure class="sheet" id="f61">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Recall counted two ways for four kinds of staged run. Counted per run, every interference, mixed-evidence and broken-receiver run was named correctly, a recall of 1.000. Counted per disrupted aircraft, 82.3 per cent of aircraft were flagged in interference runs and 58.7 per cent in mixed-evidence runs. Broken-receiver runs disrupt no aircraft. Coverage-gap runs have no per-run recall because no rule can name them, while 58.7 per cent of their aircraft were still flagged as track gaps.">
+  <defs>
+    <marker id="ah61" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
+  <circle cx="30" cy="22" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <text x="42" y="26" text-anchor="start" font-size="11" fill="#111111">per run: was the run named correctly?</text>
+  <circle cx="330" cy="22" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="342" y="26" text-anchor="start" font-size="11" fill="#111111">per aircraft: was each disrupted aircraft flagged?</text>
+  <line x1="230" y1="52" x2="230" y2="262" stroke="#d9d9d9" stroke-width="1"/>
+  <text x="230" y="280" text-anchor="middle" font-size="10" fill="#444444">0.00</text>
+  <line x1="347.5" y1="52" x2="347.5" y2="262" stroke="#d9d9d9" stroke-width="1"/>
+  <text x="347.5" y="280" text-anchor="middle" font-size="10" fill="#444444">0.25</text>
+  <line x1="465" y1="52" x2="465" y2="262" stroke="#d9d9d9" stroke-width="1"/>
+  <text x="465" y="280" text-anchor="middle" font-size="10" fill="#444444">0.50</text>
+  <line x1="582.5" y1="52" x2="582.5" y2="262" stroke="#d9d9d9" stroke-width="1"/>
+  <text x="582.5" y="280" text-anchor="middle" font-size="10" fill="#444444">0.75</text>
+  <line x1="700" y1="52" x2="700" y2="262" stroke="#d9d9d9" stroke-width="1"/>
+  <text x="700" y="280" text-anchor="middle" font-size="10" fill="#444444">1.00</text>
+  <text x="465" y="300" text-anchor="middle" font-size="10.5" fill="#444444">Recall</text>
+  <text x="20" y="82" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Interference</text>
+  <text x="20" y="97" text-anchor="start" font-size="10.5" fill="#444444">60 runs, 300 aircraft</text>
+  <line x1="616.8" y1="80" x2="700.0" y2="80" stroke="#9a9a9a" stroke-width="2"/>
+  <circle cx="616.8" cy="80" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="616.8" y="68" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">0.823</text>
+  <circle cx="700.0" cy="80" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <text x="700" y="68" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">1.000</text>
+  <text x="20" y="134" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Mixed evidence</text>
+  <text x="20" y="149" text-anchor="start" font-size="10.5" fill="#444444">60 runs, 300 aircraft</text>
+  <line x1="505.9" y1="132" x2="700.0" y2="132" stroke="#9a9a9a" stroke-width="2"/>
+  <circle cx="505.9" cy="132" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="505.9" y="120" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">0.587</text>
+  <circle cx="700.0" cy="132" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <text x="700" y="120" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">1.000</text>
+  <text x="20" y="186" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Coverage gap</text>
+  <text x="20" y="201" text-anchor="start" font-size="10.5" fill="#444444">60 runs, 300 aircraft</text>
+  <circle cx="505.9" cy="184" r="7" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+  <text x="505.9" y="172" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">0.587</text>
+  <text x="519.9" y="188" text-anchor="start" font-size="10.5" font-style="italic" fill="#444444">no rule can name this kind of run</text>
+  <text x="20" y="238" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Broken receiver</text>
+  <text x="20" y="253" text-anchor="start" font-size="10.5" fill="#444444">60 runs, no aircraft</text>
+  <circle cx="700.0" cy="236" r="7" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+  <text x="700" y="224" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">1.000</text>
+  <text x="686" y="240" text-anchor="end" font-size="10.5" font-style="italic" fill="#444444">no aircraft disrupted</text>
+</svg>
+        <figcaption class="cap" id="c61"><b>Figure 6.1:</b> Recall counted per run and per disrupted aircraft. Every staged run was named correctly, but between one disrupted aircraft in six and two in five were never flagged: the run-level answer rests on the radio evidence and needs no aircraft. The per-aircraft figure is the one result that carries information from outside the generator, because the tracks are real. Source: author.</figcaption>
+      </figure>
+      <p class="note">Exported to <code>docs/thesis_figures/fig-6-1.png</code> and <code>fig-6-1.svg</code>. From <code>detection_metrics.log</code>. Colour carries the counting method (blue per run, orange per aircraft), with the values labelled directly so the figure reads in black and white too.</p>
+      <p class="flash" aria-live="polite" data-flash="f61"></p>
+    </article>
+    <article class="plate" id="figure-6-2">
+      <div class="meta">
+        <span class="num">Figure 6.2</span><span class="chip drawn">Drawn</span><span>Section 6.3, RQ2</span>
+        <div class="actions"><button type="button" data-copy-svg="f62">Copy SVG</button><button type="button" data-copy-cap="c62" data-flash="f62">Copy caption</button></div>
+      </div>
+      <figure class="sheet" id="f62">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Where the 300 disrupted aircraft of each kind of run went. Interference: 247 flagged, 30 below the staleness threshold, 15 without a fresh enough contact, 8 on the ground. Mixed evidence and coverage gap, which disrupt aircraft the same way: 176 flagged, 51 below the staleness threshold, 9 without a fresh enough contact, 64 on the ground. Every one of the 900 is accounted for.">
+  <defs>
+    <marker id="ah62" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="300" fill="#ffffff"/>
+  <rect x="20" y="14" width="12" height="12" rx="2" fill="#257de0"/>
+  <text x="38" y="24" text-anchor="start" font-size="11" fill="#111111">flagged</text>
+  <rect x="93.4" y="14" width="12" height="12" rx="2" fill="#6a4ce2"/>
+  <text x="111.4" y="24" text-anchor="start" font-size="11" fill="#111111">below the staleness threshold</text>
+  <rect x="303.20000000000005" y="14" width="12" height="12" rx="2" fill="#00b894"/>
+  <text x="321.2" y="24" text-anchor="start" font-size="11" fill="#111111">contact not fresh enough</text>
+  <rect x="482.00000000000006" y="14" width="12" height="12" rx="2" fill="#f47230"/>
+  <text x="500" y="24" text-anchor="start" font-size="11" fill="#111111">on the ground</text>
+  <text x="20" y="78" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Interference</text>
+  <text x="20" y="93" text-anchor="start" font-size="10.5" fill="#444444">300 aircraft</text>
+  <rect x="170.0" y="60" width="467.3" height="34" rx="2" fill="#257de0"/>
+  <text x="403.6" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">247</text>
+  <rect x="639.3" y="60" width="55.0" height="34" rx="2" fill="#6a4ce2"/>
+  <text x="666.8" y="82" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">30</text>
+  <rect x="696.3" y="60" width="26.5" height="34" rx="2" fill="#00b894"/>
+  <text x="709.5" y="110" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">15</text>
+  <rect x="724.8" y="60" width="13.2" height="34" rx="2" fill="#f47230"/>
+  <text x="731.4" y="110" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">8</text>
+  <text x="20" y="140" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Mixed evidence</text>
+  <text x="20" y="155" text-anchor="start" font-size="10.5" fill="#444444">300 aircraft</text>
+  <rect x="170.0" y="122" width="332.4" height="34" rx="2" fill="#257de0"/>
+  <text x="336.2" y="144" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">176</text>
+  <rect x="504.4" y="122" width="94.9" height="34" rx="2" fill="#6a4ce2"/>
+  <text x="551.9" y="144" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">51</text>
+  <rect x="601.3" y="122" width="15.1" height="34" rx="2" fill="#00b894"/>
+  <text x="608.8" y="172" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">9</text>
+  <rect x="618.4" y="122" width="119.6" height="34" rx="2" fill="#f47230"/>
+  <text x="678.2" y="144" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">64</text>
+  <text x="20" y="202" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Coverage gap</text>
+  <text x="20" y="217" text-anchor="start" font-size="10.5" fill="#444444">300 aircraft</text>
+  <rect x="170.0" y="184" width="332.4" height="34" rx="2" fill="#257de0"/>
+  <text x="336.2" y="206" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">176</text>
+  <rect x="504.4" y="184" width="94.9" height="34" rx="2" fill="#6a4ce2"/>
+  <text x="551.9" y="206" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">51</text>
+  <rect x="601.3" y="184" width="15.1" height="34" rx="2" fill="#00b894"/>
+  <text x="608.8" y="234" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#111111">9</text>
+  <rect x="618.4" y="184" width="119.6" height="34" rx="2" fill="#f47230"/>
+  <text x="678.2" y="206" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">64</text>
+  <line x1="170.0" y1="246" x2="170.0" y2="251" stroke="#333333" stroke-width="1"/>
+  <text x="170" y="265" text-anchor="middle" font-size="10" fill="#444444">0</text>
+  <line x1="312.5" y1="246" x2="312.5" y2="251" stroke="#333333" stroke-width="1"/>
+  <text x="312.5" y="265" text-anchor="middle" font-size="10" fill="#444444">75</text>
+  <line x1="455.0" y1="246" x2="455.0" y2="251" stroke="#333333" stroke-width="1"/>
+  <text x="455" y="265" text-anchor="middle" font-size="10" fill="#444444">150</text>
+  <line x1="597.5" y1="246" x2="597.5" y2="251" stroke="#333333" stroke-width="1"/>
+  <text x="597.5" y="265" text-anchor="middle" font-size="10" fill="#444444">225</text>
+  <line x1="740.0" y1="246" x2="740.0" y2="251" stroke="#333333" stroke-width="1"/>
+  <text x="740" y="265" text-anchor="middle" font-size="10" fill="#444444">300</text>
+  <line x1="170" y1="246" x2="740" y2="246" stroke="#333333" stroke-width="1"/>
+  <text x="455" y="286" text-anchor="middle" font-size="10.5" fill="#444444">Disrupted aircraft</text>
+</svg>
+        <figcaption class="cap" id="c62"><b>Figure 6.2:</b> What happened to every disrupted aircraft. A missed aircraft was on the ground, had not yet passed the staleness threshold, or had no fresh enough contact; none is unexplained. Mixed-evidence and coverage-gap runs disrupt aircraft the same way, so their bars are identical by construction. Source: author.</figcaption>
+      </figure>
+      <p class="note">Exported to <code>docs/thesis_figures/fig-6-2.png</code> and <code>fig-6-2.svg</code>. From <code>track_gap_recall.log</code>, all three base seeds. Thresholds: position staleness over 100 s, contact within 30 s. Counts are labelled on every segment.</p>
+      <p class="flash" aria-live="polite" data-flash="f62"></p>
+    </article>
+    <article class="plate" id="table-6-3">
+      <div class="meta">
+        <span class="num">Table 6.3</span><span class="chip drawn">Drawn</span><span>Section 6.4, RQ3</span>
+        <div class="actions"><button type="button" data-copy-table="t63">Copy table</button><button type="button" data-copy-cap="ct63" data-flash="t63">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct63"><b>Table 6.3:</b> The grounding check on 41 real evidence bundles: honest citations passed and deliberately corrupted citations caught. Source: author.</div>
+        <div class="tscroll"><table class="acad wide grid" id="t63">
+<thead><tr><th>Input</th><th>Citations checked</th><th>Flagged</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td class="work">Honest: template explanations, grounded by construction</td><td>164</td><td style="background:#e3eefb"><b>0</b></td><td>None wrongly flagged</td></tr>
+<tr class="tsec"><td colspan="4">Corrupted: one citation per explanation, four ways</td></tr>
+<tr><td class="work">An invented rule</td><td>41</td><td>41</td><td>All caught</td></tr>
+<tr><td class="work">A real rule under a finding type it did not produce</td><td>41</td><td>41</td><td>All caught</td></tr>
+<tr><td class="work">A real rule with its case flipped</td><td>41</td><td>41</td><td>All caught</td></tr>
+<tr><td class="work">The bundle's own conclusion cited as evidence for itself</td><td>41</td><td>41</td><td>All caught</td></tr>
+<tr><td class="work">Corrupted, total</td><td>164</td><td style="background:#e3eefb"><b>164</b></td><td>None missed</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">From <code>grounding_catch_rate.log</code>, run on a development batch of 41 bundles, not the scored corpus. One case could not be exercised: no bundle in the corpus carries a superseded claim, so that refusal is proved only by unit tests. The check confirms a citation exists; it cannot tell whether the sentence about it is true.</p>
+      <p class="flash" aria-live="polite" data-flash="t63"></p>
+    </article>
+    <article class="plate" id="table-6-4">
+      <div class="meta">
+        <span class="num">Table 6.4</span><span class="chip drawn">Drawn</span><span>Section 6.4, RQ3</span>
+        <div class="actions"><button type="button" data-copy-table="t64">Copy table</button><button type="button" data-copy-cap="ct64" data-flash="t64">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct64"><b>Table 6.4:</b> The scored campaign: 20 bundles, explained once by the template and three times by the AI model. Source: author.</div>
+        <div class="tscroll"><table class="acad wide grid" id="t64">
+<thead><tr><th>Measure</th><th>Template</th><th>AI model</th></tr></thead>
+<tbody>
+<tr><td class="work">Explanations generated</td><td>20</td><td>60</td></tr>
+<tr><td class="work">Ungrounded citations caught</td><td>0</td><td>0</td></tr>
+<tr><td class="work">Retries after a refused reply</td><td>0</td><td>0</td></tr>
+<tr><td class="work">Fallbacks to the template</td><td>—</td><td>0</td></tr>
+<tr><td class="work">Provider calls</td><td>0</td><td>60</td></tr>
+<tr><td class="work">Tokens (prompt + completion)</td><td>0</td><td>351,375 (326,106 + 25,269)</td></tr>
+<tr><td class="work">Cost</td><td>$0</td><td>$0.85</td></tr>
+<tr><td class="work">Generation time</td><td>under 0.01 s</td><td>334 s</td></tr>
+<tr class="tsec"><td colspan="3">Agreement across the model's three answers per bundle (20 bundles)</td></tr>
+<tr><td class="work">Same grounding result</td><td>—</td><td style="background:#e3eefb"><b>20 of 20</b></td></tr>
+<tr><td class="work">Same confidence</td><td>—</td><td style="background:#e3eefb"><b>20 of 20</b></td></tr>
+<tr><td class="work">Same kinds of evidence cited</td><td>—</td><td style="background:#e3eefb"><b>20 of 20</b></td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">From <code>campaign_statistics.log</code>; the campaign ran on 28 September 2026 with a dated GPT-4.1 snapshot. Cost is in US dollars as billed ($0.854364). Only the wording of the three answers varied. The first answer is the one scored, as declared before the run.</p>
+      <p class="flash" aria-live="polite" data-flash="t64"></p>
+    </article>
+    <article class="plate" id="table-6-5">
+      <div class="meta">
+        <span class="num">Table 6.5</span><span class="chip drawn">Drawn</span><span>Section 6.4, RQ3</span>
+        <div class="actions"><button type="button" data-copy-table="t65">Copy table</button><button type="button" data-copy-cap="ct65" data-flash="t65">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct65"><b>Table 6.5:</b> Agreement between the two markers on the 20 explanations both scored, by dimension: quadratic-weighted Cohen's kappa with a 95% interval. Source: author.</div>
+        <div class="tscroll"><table class="acad wide grid" id="t65">
+<thead><tr><th>Dimension</th><th>Kappa</th><th>95% interval</th><th>Same score</th><th>Within one point</th></tr></thead>
+<tbody>
+<tr><td class="work">Evidence use</td><td>0.08</td><td>−0.01 to 0.17</td><td>1 of 20</td><td>3 of 20</td></tr>
+<tr><td class="work">Uncertainty</td><td>0.08</td><td>−0.07 to 0.24</td><td>3 of 20</td><td>13 of 20</td></tr>
+<tr><td class="work">Alternative explanations</td><td style="background:#fde7dc"><b>−0.30</b></td><td>−0.60 to −0.04</td><td>2 of 20</td><td>12 of 20</td></tr>
+<tr><td class="work">Recommended action</td><td>−0.03</td><td>−0.28 to 0.17</td><td>4 of 20</td><td>15 of 20</td></tr>
+<tr><td class="work">Overall usefulness</td><td>0.21</td><td>0.05 to 0.46</td><td>3 of 20</td><td>11 of 20</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">From <code>inter_rater_agreement.log</code>; scores as each marker first entered them. The interval resamples whole packages (10,000 draws, seed fixed in advance). The shaded value is the one dimension where the markers agreed less than chance.</p>
+      <p class="flash" aria-live="polite" data-flash="t65"></p>
+    </article>
+    <article class="plate" id="table-6-6">
+      <div class="meta">
+        <span class="num">Table 6.6</span><span class="chip drawn">Drawn</span><span>Section 6.4, RQ3</span>
+        <div class="actions"><button type="button" data-copy-table="t66">Copy table</button><button type="button" data-copy-cap="ct66" data-flash="t66">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct66"><b>Table 6.6:</b> The AI model minus the template, per dimension, on the ten packages both markers scored: each marker separately and the two averaged. Source: author.</div>
+        <div class="tscroll"><table class="acad wide grid" id="t66">
+<thead><tr><th>Dimension</th><th>First marker</th><th>Second marker</th><th>Averaged</th><th>Same direction?</th></tr></thead>
+<tbody>
+<tr><td class="work">Evidence use</td><td style="background:#e3eefb">+0.60</td><td style="background:#e3eefb">+1.40</td><td style="background:#e3eefb"><b>+1.00</b></td><td>Yes</td></tr>
+<tr><td class="work">Overall usefulness</td><td style="background:#e3eefb">+1.30</td><td style="background:#e3eefb">+1.10</td><td style="background:#e3eefb"><b>+1.20</b></td><td>Yes</td></tr>
+<tr><td class="work">Uncertainty</td><td style="background:#e3eefb">+1.20</td><td style="background:#e3eefb">+0.10</td><td style="background:#e3eefb"><b>+0.65</b></td><td>Yes, only just</td></tr>
+<tr><td class="work">Recommended action</td><td style="background:#e3eefb">+1.00</td><td style="background:#e3eefb">+0.10</td><td style="background:#e3eefb"><b>+0.55</b></td><td>Yes, only just</td></tr>
+<tr><td class="work">Alternative explanations</td><td style="background:#e3eefb">+1.10</td><td style="background:#fde7dc">−0.80</td><td style="background:#e3eefb"><b>+0.15</b></td><td>No</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">Points on the five-point scale, ten packages, scores as first given; the planned discussion of widely separated scores was not held. Blue cells favour the AI model, orange the template. The defensible claim is the direction on evidence use and overall usefulness, not the size.</p>
+      <p class="flash" aria-live="polite" data-flash="t66"></p>
+    </article>
+  </section>
+  <!-- ch6:end -->
 
   <!-- appc:start -->
   <section class="chap" aria-labelledby="appc">
@@ -2074,17 +2339,14 @@ footer { font-size: 13.5px; color: var(--muted); }
 <tr data-status="drawn"><td class="rnum"><a href="#figure-5-2">Figure 5.2</a></td><td>Position staleness and contact staleness: why the canonical record carries both</td><td>5.2 Data in</td><td class="src">Progress note, &#x27;Two clocks, not one&#x27;</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-5-3">Figure 5.3</a></td><td>How an evidence window is bounded for a reporting gap and for a frozen position</td><td>5.3 Detection, evidence and explanation</td><td class="src">Progress note, &#x27;one in eleven pointed at nothing&#x27;</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr class="chrow"><th colspan="5" scope="colgroup">Chapter 6 · Evaluation</th></tr>
-<tr data-status="todo"><td class="rnum">Table 6.1</td><td>What was staged against what the system concluded</td><td>RQ2 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;Nothing was ever called by the wrong name&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Table 6.2</td><td>False alarms on quiet runs and coverage-gap runs</td><td>RQ2 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;The two silences&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Figure 6.1</td><td>Recall counted per run against recall counted per disrupted aircraft</td><td>RQ2 results</td><td class="src"><a href="https://claude.ai/artifact/EWBjmeDNmZzAVK6FaMFXph#evaluation">Interactive report, Figure 11; Progress note, &#x27;two recalls&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Figure 6.2</td><td>Where every disrupted aircraft went, per 300 staged</td><td>RQ2 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;A perfect score is a weaker result&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Figure 6.3</td><td>Detection delay by kind of run</td><td>RQ2 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;How long it took to know&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Figure 6.4</td><td>False broken-receiver reports before and after the minimum-duration rule</td><td>RQ2 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;The first fix&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Table 6.3</td><td>What adding the third source changed, and how long it took</td><td>RQ1 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;A third source, and what it cost&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Table 6.4</td><td>Grounding check: corrupted citations caught, honest citations passed</td><td>RQ3 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;Checking what it says&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Table 6.5</td><td>The scored campaign: generations, fallbacks and cost</td><td>RQ3 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;Twenty questions, asked and paid for&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="todo"><td class="rnum">Table 6.6</td><td>Agreement across three generations per bundle</td><td>RQ3 results</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;Asked three times&#x27;</a></td><td><span class="chip todo">To redraw</span></td></tr>
-<tr data-status="wait"><td class="rnum">Table 6.7</td><td>Inter-rater agreement (weighted κ) by rubric dimension</td><td>RQ3 results</td><td class="src">Second rater&#x27;s scores</td><td><span class="chip wait">Waiting on data</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-6-1">Table 6.1</a></td><td>What adding the third source changed, and how long it took</td><td>6.2 RQ1</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-6-2">Table 6.2</a></td><td>Staged against concluded, with false alarms and delay</td><td>6.3 RQ2</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#figure-6-1">Figure 6.1</a></td><td>Recall per run against recall per disrupted aircraft</td><td>6.3 RQ2</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#figure-6-2">Figure 6.2</a></td><td>Where every disrupted aircraft went</td><td>6.3 RQ2</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-6-3">Table 6.3</a></td><td>Grounding check: honest citations passed, corrupted ones caught</td><td>6.4 RQ3</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-6-4">Table 6.4</a></td><td>The scored campaign, with agreement across the model's three answers</td><td>6.4 RQ3</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-6-5">Table 6.5</a></td><td>Marker agreement (weighted kappa) by dimension</td><td>6.4 RQ3</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-6-6">Table 6.6</a></td><td>AI model minus template, per marker, on the same ten packages</td><td>6.4 RQ3</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr class="chrow"><th colspan="5" scope="colgroup">Appendix C · Figures moved out of Chapter 4 (letter provisional)</th></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-c-1">Figure C.1</a></td><td>The corpus bounding box and the seven-receiver network</td><td>Cited from 4.4</td><td class="src"><a href="https://claude.ai/artifact/EWBjmeDNmZzAVK6FaMFXph#data">Interactive report, Figure 2; Progress note, &#x27;Where the data comes from&#x27;</a></td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-c-2">Figure C.2</a></td><td>A quiet run and a staged run from one seed; their difference is the answer key</td><td>Cited from 4.4</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;What a run is actually made of&#x27;</a></td><td><span class="chip drawn">Drawn</span></td></tr>
@@ -2097,7 +2359,7 @@ footer { font-size: 13.5px; color: var(--muted); }
     </div>
   </section>
 
-  <footer>Last updated 23 November 2026. Numbering will be revised once each chapter's order of figures is fixed.</footer>
+  <footer>Last updated 28 November 2026. Numbering will be revised once each chapter's order of figures is fixed.</footer>
 </div>
 
 <script>
