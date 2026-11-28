@@ -1438,7 +1438,7 @@ footer { font-size: 13.5px; color: var(--muted); }
         <div class="actions"><button type="button" data-copy-table="t61">Copy table</button><button type="button" data-copy-cap="ct61" data-flash="t61">Copy caption</button></div>
       </div>
       <div class="sheet">
-        <div class="cap" id="ct61"><b>Table 6.1:</b> What adding the third source, a receiver health feed, changed in the system, and how long it took. Source: author.</div>
+        <div class="cap" id="ct61"><b>Table 6.1:</b> What adding the third source, a receiver health feed, changed in the system. Source: author.</div>
         <div class="tscroll"><table class="acad wide grid" id="t61">
 <thead><tr><th>What changed</th><th>Files</th><th>Lines added</th><th>Lines removed</th></tr></thead>
 <tbody>
@@ -1446,13 +1446,12 @@ footer { font-size: 13.5px; color: var(--muted); }
 <tr><td class="work">Existing code: the list of record types the system knows</td><td>1</td><td>17</td><td>1</td></tr>
 <tr><td class="work">New tests</td><td>1</td><td>519</td><td>0</td></tr>
 <tr><td class="work">Ingest, validation, pseudonymisation, storage, schema, detection, API, screens</td><td style="background:#e3eefb"><b>0</b></td><td>—</td><td>—</td></tr>
-<tr class="tsec"><td colspan="4">Time</td></tr>
-<tr><td class="work">Active time, waits for review removed</td><td colspan="3">17 min 14 s, of which about 7 min was the test suite running</td></tr>
+<tr class="tsec"><td colspan="4">Effect on the rest of the system</td></tr>
 <tr><td class="work">Database migration needed</td><td colspan="3">None</td></tr>
 <tr><td class="work">Detection results and the Operational Picture, with and without the feed</td><td colspan="3">Identical</td></tr>
 </tbody></table></div>
       </div>
-      <p class="note">From the git history and the timed record of the work; the failure conditions were written down before any code. The shaded zero is the result RQ1 turns on. The minutes are a lower bound: the work was done by someone who knew the code.</p>
+      <p class="note">From the git history; the failure conditions were written down before any code. The shaded zero is the result RQ1 turns on. The time taken is left out of the table; if it is quoted at all, quote it in the text as a lower bound, since the work was done by someone who already knew the code.</p>
       <p class="flash" aria-live="polite" data-flash="t61"></p>
     </article>
     <article class="plate" id="table-6-2">
@@ -2339,7 +2338,7 @@ footer { font-size: 13.5px; color: var(--muted); }
 <tr data-status="drawn"><td class="rnum"><a href="#figure-5-2">Figure 5.2</a></td><td>Position staleness and contact staleness: why the canonical record carries both</td><td>5.2 Data in</td><td class="src">Progress note, &#x27;Two clocks, not one&#x27;</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-5-3">Figure 5.3</a></td><td>How an evidence window is bounded for a reporting gap and for a frozen position</td><td>5.3 Detection, evidence and explanation</td><td class="src">Progress note, &#x27;one in eleven pointed at nothing&#x27;</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr class="chrow"><th colspan="5" scope="colgroup">Chapter 6 · Evaluation</th></tr>
-<tr data-status="drawn"><td class="rnum"><a href="#table-6-1">Table 6.1</a></td><td>What adding the third source changed, and how long it took</td><td>6.2 RQ1</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-6-1">Table 6.1</a></td><td>What adding the third source changed</td><td>6.2 RQ1</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#table-6-2">Table 6.2</a></td><td>Staged against concluded, with false alarms and delay</td><td>6.3 RQ2</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-6-1">Figure 6.1</a></td><td>Recall per run against recall per disrupted aircraft</td><td>6.3 RQ2</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-6-2">Figure 6.2</a></td><td>Where every disrupted aircraft went</td><td>6.3 RQ2</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
