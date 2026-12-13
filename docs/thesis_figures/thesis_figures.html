@@ -113,12 +113,302 @@ footer { font-size: 13.5px; color: var(--muted); }
     <ul>
       <li>Numbered by chapter: Figure 2.1, Table 2.1. Figure captions sit below the figure; table captions sit above the table.</li>
       <li>Every item ends with its source: "Source: author" for new work, "Adapted from …" when redrawn from someone else's figure.</li>
-      <li>Figures are black and grey on white, so they print and photocopy cleanly.</li>
+      <li>Figures share one colour key: <span style="display:inline-block;width:.8em;height:.8em;background:#257de0;border-radius:2px;vertical-align:-1px"></span>&nbsp;<b>blue</b> for EM Fusion&#x27;s own deterministic pipeline and what it stores or concludes; <span style="display:inline-block;width:.8em;height:.8em;background:#f47230;border-radius:2px;vertical-align:-1px"></span>&nbsp;<b>orange</b> for anything abnormal (an off-normal reading, a stale position, a failure); <span style="display:inline-block;width:.8em;height:.8em;background:#6a4ce2;border-radius:2px;vertical-align:-1px"></span>&nbsp;<b>violet</b> for the hypothesis layer and the AI model; <span style="display:inline-block;width:.8em;height:.8em;background:#00b894;border-radius:2px;vertical-align:-1px"></span>&nbsp;<b>aqua</b> for the human analyst; grey for outside sources, context, and what was not built. Charts in Chapters 1 and 6 use the same hues for their own series. Every coloured mark also carries a label or symbol, so figures still read in black and white.</li>
       <li>One font, Arial, for every figure label, table and caption, so nothing changes style between items. To match a thesis template in another font, change one setting.</li>
       <li>Tables are fully ruled: a line around every cell, with a heavier outer border and header rule. In the thesis, rebuild them as real Word tables rather than pasting images; "Copy table" pastes as an editable, ruled table.</li>
       <li>Refer to every item in the text before it appears, and say what the reader should take from it.</li>
     </ul>
   </section>
+
+  <!-- ch1:start -->
+  <section class="chap" aria-labelledby="ch1">
+    <h2 id="ch1">Chapter 1 · Introduction</h2>
+
+    <article class="plate" id="figure-1-1">
+      <div class="meta">
+        <span class="num">Figure 1.1</span><span class="chip drawn">Drawn</span><span>Section 1.1, Background and problem</span>
+        <div class="actions"><button type="button" data-copy-svg="f11">Copy SVG</button><button type="button" data-copy-cap="c11" data-flash="f11">Copy caption</button></div>
+      </div>
+      <figure class="sheet" id="f11">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="A grid of three causes by three views. Columns: interference, a broken receiver, and a data-source gap. Row one, the radio receivers: interference raises three neighbouring receivers, a broken receiver raises one while its neighbours stay quiet, and a data-source gap leaves them all quiet, so the radio feed alone reads it as nothing wrong. Row two, the aircraft tracks: interference and a data-source gap both stop two of four aircraft updating and look identical, while a broken receiver leaves the tracks untouched, so the aircraft feed alone misses it. Row three, both feeds together, names all three causes correctly.">
+  <defs>
+    <marker id="ah11" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="560" fill="#ffffff"/>
+  <text x="282" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#111111">Interference</text>
+  <text x="282" y="43" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">a real emission in the area</text>
+  <text x="470" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#111111">Receiver fault</text>
+  <text x="470" y="43" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">one receiver is broken</text>
+  <text x="658" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="#111111">Data-source gap</text>
+  <text x="658" y="43" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">the aircraft feed loses contact</text>
+  <text x="20" y="26" text-anchor="start" font-size="10.5" fill="#444444">What is really</text>
+  <text x="20" y="40" text-anchor="start" font-size="10.5" fill="#444444">happening</text>
+  <text x="20" y="86" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Radio receivers</text>
+  <text x="20" y="101" text-anchor="start" font-size="10" fill="#444444">one channel, four</text>
+  <text x="20" y="114.5" text-anchor="start" font-size="10" fill="#444444">neighbouring receivers</text>
+  <rect x="196" y="64" width="172" height="112" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+  <line x1="206" y1="116" x2="358" y2="116" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="208.5" y="94" width="30" height="58" rx="3" fill="#f47230"/>
+  <rect x="208.5" y="149" width="30" height="3" fill="#f47230"/>
+  <text x="223.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-04</text>
+  <rect x="247.5" y="82" width="30" height="70" rx="3" fill="#f47230"/>
+  <rect x="247.5" y="149" width="30" height="3" fill="#f47230"/>
+  <text x="262.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-05</text>
+  <rect x="286.5" y="98" width="30" height="54" rx="3" fill="#f47230"/>
+  <rect x="286.5" y="149" width="30" height="3" fill="#f47230"/>
+  <text x="301.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-06</text>
+  <rect x="325.5" y="131" width="30" height="21" rx="3" fill="#c4c9d1"/>
+  <rect x="325.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="340.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-07</text>
+  <line x1="206" y1="152" x2="358" y2="152" stroke="#333333" stroke-width="1"/>
+  <circle cx="208" cy="194" r="8" fill="#257de0"/>
+  <text x="208" y="198" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+  <text x="222" y="198" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">an emission</text>
+  <rect x="384" y="64" width="172" height="112" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+  <line x1="394" y1="116" x2="546" y2="116" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="396.5" y="130" width="30" height="22" rx="3" fill="#c4c9d1"/>
+  <rect x="396.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="411.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-04</text>
+  <rect x="435.5" y="82" width="30" height="70" rx="3" fill="#f47230"/>
+  <rect x="435.5" y="149" width="30" height="3" fill="#f47230"/>
+  <text x="450.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-05</text>
+  <rect x="474.5" y="128" width="30" height="24" rx="3" fill="#c4c9d1"/>
+  <rect x="474.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="489.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-06</text>
+  <rect x="513.5" y="131" width="30" height="21" rx="3" fill="#c4c9d1"/>
+  <rect x="513.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="528.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-07</text>
+  <line x1="394" y1="152" x2="546" y2="152" stroke="#333333" stroke-width="1"/>
+  <circle cx="396" cy="194" r="8" fill="#257de0"/>
+  <text x="396" y="198" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+  <text x="410" y="198" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">the receiver</text>
+  <rect x="572" y="64" width="172" height="112" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+  <line x1="582" y1="116" x2="734" y2="116" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="584.5" y="130" width="30" height="22" rx="3" fill="#c4c9d1"/>
+  <rect x="584.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="599.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-04</text>
+  <rect x="623.5" y="132" width="30" height="20" rx="3" fill="#c4c9d1"/>
+  <rect x="623.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="638.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-05</text>
+  <rect x="662.5" y="128" width="30" height="24" rx="3" fill="#c4c9d1"/>
+  <rect x="662.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="677.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-06</text>
+  <rect x="701.5" y="131" width="30" height="21" rx="3" fill="#c4c9d1"/>
+  <rect x="701.5" y="149" width="30" height="3" fill="#c4c9d1"/>
+  <text x="716.5" y="166" text-anchor="middle" font-size="9.5" fill="#444444">RF-07</text>
+  <line x1="582" y1="152" x2="734" y2="152" stroke="#333333" stroke-width="1"/>
+  <circle cx="584" cy="194" r="8" fill="#f47230"/>
+  <text x="584" y="198" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✗</text>
+  <text x="598" y="198" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">nothing wrong</text>
+  <text x="20" y="244" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Aircraft tracks</text>
+  <text x="20" y="259" text-anchor="start" font-size="10" fill="#444444">position reports</text>
+  <text x="20" y="272.5" text-anchor="start" font-size="10" fill="#444444">in the area, over time</text>
+  <rect x="196" y="222" width="172" height="112" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+  <circle cx="212.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="226.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="240.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="254.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="268.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="282.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="296.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="310.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="324.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="338.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="352.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="212.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="226.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="240.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="254.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="268.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="282.0" cy="262" r="3" fill="#f47230"/>
+  <line x1="291.0" y1="262" x2="352.0" y2="262" stroke="#f47230" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <circle cx="212.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="226.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="240.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="254.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="268.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="282.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="296.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="310.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="324.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="338.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="352.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="212.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="226.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="240.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="254.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="268.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="282.0" cy="302" r="3" fill="#f47230"/>
+  <line x1="291.0" y1="302" x2="352.0" y2="302" stroke="#f47230" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <line x1="212" y1="320" x2="352" y2="320" stroke="#333333" stroke-width="1"/>
+  <text x="212" y="331" text-anchor="start" font-size="9.5" fill="#444444">time</text>
+  <path d="M238,328 L258,328" fill="none" stroke="#333333" stroke-width="1" marker-end="url(#ah11)"/>
+  <circle cx="208" cy="352" r="8" fill="#f47230"/>
+  <text x="208" y="356" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">?</text>
+  <text x="222" y="356" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">lost: cause unknown</text>
+  <rect x="384" y="222" width="172" height="112" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+  <circle cx="400.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="414.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="428.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="442.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="456.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="470.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="484.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="498.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="512.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="526.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="540.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="400.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="414.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="428.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="442.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="456.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="470.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="484.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="498.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="512.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="526.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="540.0" cy="262" r="3" fill="#c4c9d1"/>
+  <circle cx="400.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="414.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="428.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="442.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="456.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="470.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="484.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="498.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="512.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="526.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="540.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="400.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="414.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="428.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="442.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="456.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="470.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="484.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="498.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="512.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="526.0" cy="302" r="3" fill="#c4c9d1"/>
+  <circle cx="540.0" cy="302" r="3" fill="#c4c9d1"/>
+  <line x1="400" y1="320" x2="540" y2="320" stroke="#333333" stroke-width="1"/>
+  <text x="400" y="331" text-anchor="start" font-size="9.5" fill="#444444">time</text>
+  <path d="M426,328 L446,328" fill="none" stroke="#333333" stroke-width="1" marker-end="url(#ah11)"/>
+  <circle cx="396" cy="352" r="8" fill="#f47230"/>
+  <text x="396" y="356" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✗</text>
+  <text x="410" y="356" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">nothing wrong</text>
+  <rect x="572" y="222" width="172" height="112" fill="#ffffff" stroke="#d9d9d9" stroke-width="1"/>
+  <circle cx="588.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="602.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="616.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="630.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="644.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="658.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="672.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="686.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="700.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="714.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="728.0" cy="242" r="3" fill="#c4c9d1"/>
+  <circle cx="588.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="602.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="616.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="630.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="644.0" cy="262" r="3" fill="#f47230"/>
+  <circle cx="658.0" cy="262" r="3" fill="#f47230"/>
+  <line x1="667.0" y1="262" x2="728.0" y2="262" stroke="#f47230" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <circle cx="588.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="602.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="616.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="630.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="644.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="658.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="672.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="686.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="700.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="714.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="728.0" cy="282" r="3" fill="#c4c9d1"/>
+  <circle cx="588.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="602.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="616.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="630.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="644.0" cy="302" r="3" fill="#f47230"/>
+  <circle cx="658.0" cy="302" r="3" fill="#f47230"/>
+  <line x1="667.0" y1="302" x2="728.0" y2="302" stroke="#f47230" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <line x1="588" y1="320" x2="728" y2="320" stroke="#333333" stroke-width="1"/>
+  <text x="588" y="331" text-anchor="start" font-size="9.5" fill="#444444">time</text>
+  <path d="M614,328 L634,328" fill="none" stroke="#333333" stroke-width="1" marker-end="url(#ah11)"/>
+  <circle cx="584" cy="352" r="8" fill="#f47230"/>
+  <text x="584" y="356" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">?</text>
+  <text x="598" y="356" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">lost: cause unknown</text>
+  <path d="M282.0,372 L282.0,382 L658.0,382 L658.0,372" fill="none" stroke="#111111" stroke-width="1.2"/>
+  <rect x="305.0" y="375" width="330" height="16" fill="#ffffff"/>
+  <text x="470" y="387" text-anchor="middle" font-size="10.5" font-style="italic" fill="#111111">interference and a data-source gap look the same here</text>
+  <line x1="20" y1="398" x2="744" y2="398" stroke="#333333" stroke-width="1"/>
+  <text x="20" y="432" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Both feeds together</text>
+  <text x="20" y="447" text-anchor="start" font-size="10" fill="#444444">compared by time</text>
+  <text x="20" y="460.5" text-anchor="start" font-size="10" fill="#444444">and place</text>
+  <rect x="196" y="410" width="172" height="64" fill="#e3eefb" stroke="none"/>
+  <text x="282" y="432" text-anchor="middle" font-size="10.5" fill="#444444">radio raised</text>
+  <text x="282" y="446" text-anchor="middle" font-size="10.5" fill="#444444">and aircraft lost</text>
+  <circle cx="242" cy="462" r="8" fill="#257de0"/>
+  <text x="242" y="466" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+  <text x="256" y="466" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">interference</text>
+  <rect x="384" y="410" width="172" height="64" fill="#e3eefb" stroke="none"/>
+  <text x="470" y="432" text-anchor="middle" font-size="10.5" fill="#444444">one receiver raised,</text>
+  <text x="470" y="446" text-anchor="middle" font-size="10.5" fill="#444444">neighbours and aircraft fine</text>
+  <circle cx="430" cy="462" r="8" fill="#257de0"/>
+  <text x="430" y="466" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+  <text x="444" y="466" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">the receiver</text>
+  <rect x="572" y="410" width="172" height="64" fill="#e3eefb" stroke="none"/>
+  <text x="658" y="432" text-anchor="middle" font-size="10.5" fill="#444444">radio quiet</text>
+  <text x="658" y="446" text-anchor="middle" font-size="10.5" fill="#444444">but aircraft lost</text>
+  <circle cx="618" cy="462" r="8" fill="#257de0"/>
+  <text x="618" y="466" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+  <text x="632" y="466" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">a data-source gap</text>
+  <circle cx="28" cy="508" r="8" fill="#257de0"/>
+  <text x="28" y="512" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✓</text>
+  <text x="42" y="512" text-anchor="start" font-size="10.5" fill="#111111">read correctly</text>
+  <circle cx="158" cy="508" r="8" fill="#f47230"/>
+  <text x="158" y="512" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">✗</text>
+  <text x="172" y="512" text-anchor="start" font-size="10.5" fill="#111111">misread</text>
+  <circle cx="288" cy="508" r="8" fill="#f47230"/>
+  <text x="288" y="512" text-anchor="middle" font-size="11" font-weight="bold" fill="#ffffff">?</text>
+  <text x="302" y="512" text-anchor="start" font-size="10.5" fill="#111111">ambiguous</text>
+  <rect x="416" y="501" width="14" height="14" rx="2" fill="#f47230"/>
+  <text x="436" y="512" text-anchor="start" font-size="10.5" fill="#111111">abnormal reading</text>
+  <rect x="560" y="501" width="14" height="14" rx="2" fill="#c4c9d1"/>
+  <text x="580" y="512" text-anchor="start" font-size="10.5" fill="#111111">normal</text>
+  <text x="20" y="538" text-anchor="start" font-size="10" font-style="italic" fill="#444444">Illustrative: bar heights and track counts are not measurements.</text>
+</svg>
+        <figcaption class="cap" id="c11"><b>Figure 1.1:</b> One change, three explanations. Each column is a different cause and each row what one feed shows. Neither feed alone names all three: the radio feed cannot see a data-source gap, and in the aircraft feed interference and a data-source gap look the same. Compared by time and place, the two feeds separate them. Source: author.</figcaption>
+      </figure>
+      <p class="note">Exported to <code>docs/thesis_figures/fig-1-1.png</code> and <code>fig-1-1.svg</code>. Illustrative, not measured. It states the problem, not what the build does: the build names the first two causes, and the rule for the third was descoped (Table 6.2). Colour marks abnormal readings and misreads; every mark also carries a symbol and a word, so the figure reads in black and white.</p>
+      <p class="flash" aria-live="polite" data-flash="f11"></p>
+    </article>
+    <article class="plate" id="table-1-1">
+      <div class="meta">
+        <span class="num">Table 1.1</span><span class="chip drawn">Drawn</span><span>Section 1.2, Aim and research questions</span>
+        <div class="actions"><button type="button" data-copy-table="t11">Copy table</button><button type="button" data-copy-cap="ct11" data-flash="t11">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct11"><b>Table 1.1:</b> The research questions, what was measured for each, and where each is built and answered. Source: author.</div>
+        <div class="tscroll"><table class="acad wide grid" id="t11">
+<thead><tr><th></th><th>Theme</th><th>Question, in short</th><th>What was measured</th><th>Built in</th><th>Answered in</th></tr></thead>
+<tbody>
+<tr><td class="work"><b>RQ1</b></td><td>Data abstraction and fusion</td><td>How can dissimilar sources be brought into one common data model through a Data Abstraction Layer?</td><td>What adding a third source changed: files, lines, and whether anything behind the layer had to change</td><td>4.2, 5.2</td><td>6.2</td></tr>
+<tr><td class="work"><b>RQ2</b></td><td>Anomaly detection</td><td>How well can baseline comparison and detection rules find deviations in radio and aircraft data?</td><td>Precision, recall, false alarms and delay over 300 staged runs with a known answer</td><td>4.5, 5.3</td><td>6.3</td></tr>
+<tr><td class="work"><b>RQ3</b></td><td>AI-assisted explanation</td><td>How can a constrained AI layer explain a conclusion, keep the human in charge and avoid unsupported claims?</td><td>Corrupted citations caught by the grounding check; blind marking by two markers against a template</td><td>4.6, 5.3</td><td>6.4</td></tr>
+<tr><td class="work"><b>Main</b></td><td>The three together</td><td>How can fusion, detection and constrained AI support explainable human decisions?</td><td>Drawn from the three answers above</td><td>—</td><td>7, 8</td></tr>
+</tbody>
+</table></div>
+      </div>
+      <p class="note">Questions shortened; quote them in full in Section 1.2 from the project scope. Section numbers follow the current drafts of Chapters 4 to 6; check them once the chapter order is final.</p>
+      <p class="flash" aria-live="polite" data-flash="t11"></p>
+    </article>
+  </section>
+  <!-- ch1:end -->
 
   <section class="chap" aria-labelledby="ch2">
     <h2 id="ch2">Chapter 2 · Literature review</h2>
@@ -146,14 +436,14 @@ footer { font-size: 13.5px; color: var(--muted); }
 
   <!-- pipeline boxes -->
   <g stroke="#333333" stroke-width="1" fill="#ffffff">
-    <rect x="230" y="56" width="300" height="40"/>
-    <rect x="230" y="110" width="300" height="40"/>
-    <rect x="230" y="164" width="300" height="40"/>
-    <rect x="230" y="218" width="300" height="40"/>
-    <rect x="230" y="272" width="300" height="40"/>
-    <rect x="230" y="326" width="300" height="40"/>
-    <rect x="230" y="380" width="300" height="40"/>
-    <rect x="230" y="434" width="300" height="40" fill="#ececec"/>
+    <rect x="230" y="56" width="300" height="40" fill="#eef0f2" stroke="#8a8a8a" stroke-width="1.2"/>
+    <rect x="230" y="110" width="300" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="230" y="164" width="300" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="230" y="218" width="300" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="230" y="272" width="300" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="230" y="326" width="300" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="230" y="380" width="300" height="40" fill="#ece8fc" stroke="#6a4ce2" stroke-width="1.2"/>
+    <rect x="230" y="434" width="300" height="40" fill="#d4f4ea" stroke="#00b894" stroke-width="1.2"/>
   </g>
   <g text-anchor="middle" fill="#111111">
     <text x="380" y="73" font-size="12.5" font-weight="bold">Sources</text>
@@ -231,11 +521,73 @@ footer { font-size: 13.5px; color: var(--muted); }
 
     <article class="plate" id="table-2-1">
       <div class="meta">
-        <span class="num">Table 2.1</span><span class="chip draft">Draft</span><span>Section 2.6, beside the gap statement</span>
+        <span class="num">Table 2.1</span><span class="chip drawn">Drawn</span><span>Section 2.3, Data fusion, abstraction and provenance</span>
+        <div class="actions"><button type="button" data-copy-table="t2q" data-cap="ct2q">Copy table</button><button type="button" data-copy-cap="ct2q" data-flash="t2q">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct2q"><b>Table 2.1:</b> The four categories of data quality and what each judges. Adapted from Wang and Strong (1996).</div>
+        <div class="tscroll"><table class="acad grid" id="t2q">
+<thead><tr><th>Category</th><th>What it judges</th></tr></thead>
+<tbody>
+<tr><td class="work">Intrinsic</td><td>Whether the data is accurate, objective, believable and from a reputable source, in its own right</td></tr>
+<tr><td class="work">Contextual</td><td>Whether the data suits the task in hand: relevant, timely, complete, of the right amount, and adding value</td></tr>
+<tr><td class="work">Representational</td><td>Whether the data is easy to interpret and understand, and presented in a concise, consistent format</td></tr>
+<tr><td class="work">Accessibility</td><td>Whether the data can be reached when needed, and access to it is secure</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">Wang and Strong group fifteen dimensions into these four categories; each row names that category’s dimensions in plain words, so check them against their paper before submission. This replaces the table in the current draft, where “explainability” is not one of their terms. A feed that arrives late falls short on contextual quality, not representational.</p>
+      <p class="flash" aria-live="polite" data-flash="t2q"></p>
+    </article>
+
+    <article class="plate" id="table-2-2">
+      <div class="meta">
+        <span class="num">Table 2.2</span><span class="chip drawn">Drawn</span><span>Section 2.3, Data fusion, abstraction and provenance</span>
+        <div class="actions"><button type="button" data-copy-table="t2f" data-cap="ct2f">Copy table</button><button type="button" data-copy-cap="ct2f" data-flash="t2f">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct2f"><b>Table 2.2:</b> Early, late and hybrid fusion compared on what is combined, what each gains and loses under disruption, and the cost of adding a source. Source: author, drawing on Hall and Llinas (1997), Dasarathy (1997), Castanedo (2013) and Baltrušaitis, Ahuja and Morency (2019).</div>
+        <div class="tscroll"><table class="acad grid" id="t2f">
+<thead><tr><th></th><th>Early (data level)</th><th>Late (decision level)</th><th>Hybrid (shared representation)</th></tr></thead>
+<tbody>
+<tr><td class="work">What is combined</td><td>Raw readings, aligned in time and place before any judgement</td><td>Each source’s own verdict, from separate pipelines</td><td>Each source translated into one shared format, then judged together</td></tr>
+<tr><td class="work">Strength</td><td>Keeps every correlation between sources</td><td>Modular: a failed pipeline fails alone</td><td>Sources stay separate at the edge; their evidence stays comparable in the middle</td></tr>
+<tr><td class="work">Weakness under disruption</td><td>Every source must share one format and clock; one bad source contaminates everything downstream</td><td>Evidence from different sources is never compared: a stalled aircraft and a raised receiver are judged apart</td><td>The shared format must be designed up front; a source that does not fit forces a change to it</td></tr>
+<tr><td class="work">Cost of adding a source</td><td>High: the fusion step itself changes</td><td>Low for each source, but separate pipelines multiply (Sculley et al., 2015)</td><td>Low, if the shared format holds</td></tr>
+<tr class="ours"><td class="work">In EM Fusion</td><td>—</td><td>—</td><td><b>Chosen.</b> One adapter per source, one canonical observation, detection rules that compare across sources; provenance recorded at the adapter</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">The last row is the design choice the table justifies, and its condition, “if the shared format holds”, is what RQ1 tests. Late fusion’s weakness is the failure Figure 1.1 shows.</p>
+      <p class="flash" aria-live="polite" data-flash="t2f"></p>
+    </article>
+
+    <article class="plate" id="table-2-3">
+      <div class="meta">
+        <span class="num">Table 2.3</span><span class="chip drawn">Drawn</span><span>Section 2.4, Detecting anomalies in telemetry</span>
+        <div class="actions"><button type="button" data-copy-table="t2d" data-cap="ct2d">Copy table</button><button type="button" data-copy-cap="ct2d" data-flash="t2d">Copy caption</button></div>
+      </div>
+      <div class="sheet">
+        <div class="cap" id="ct2d"><b>Table 2.3:</b> Fixed rules and learned models compared on five criteria. Source: author, drawing on the works listed in the last column.</div>
+        <div class="tscroll"><table class="acad grid" id="t2d">
+<thead><tr><th>Criterion</th><th>Fixed rules (thresholds, baselines, comparison with neighbours)</th><th>Learned models</th><th>Main sources</th></tr></thead>
+<tbody>
+<tr><td class="work">False positives</td><td>Alarm conditions are explicit and can be tuned against a known answer; rare events still make false alarms costly</td><td>The decision boundary is learned, so it is harder to tune; false alarms are a main barrier to operational use</td><td>Axelsson (2000); Sommer and Paxson (2010)</td></tr>
+<tr><td class="work">Processing latency</td><td>A small, fixed cost per reading and no training step</td><td>Training and retraining cost; many models need a window of history before they can score a reading</td><td>Ahmad et al. (2017); Choudhary, Kejariwal and Orsini (2017)</td></tr>
+<tr><td class="work">Concept drift</td><td>Does not adapt: the baseline must be rebuilt when normal changes, but a stale threshold is visible and can be checked</td><td>Adaptive models can follow drift, but may also misread drift as an anomaly, or slowly absorb a deliberate change into normal</td><td>Gama et al. (2014); Ahmad et al. (2017); Maldonado et al. (2025)</td></tr>
+<tr><td class="work">Explainability</td><td>Each alarm names the rule and the readings that fired it</td><td>Explanations are produced after the fact and only approximate what the model did</td><td>Rudin (2019)</td></tr>
+<tr><td class="work">Detection power</td><td>Finds only the patterns it was written for</td><td>Can learn non-linear patterns across many variables, but the advantage is not consistent across benchmarks</td><td>Huang et al. (2020); Wu and Keogh (2023); Schmidl, Wenig and Papenbrock (2022); Rewicki, Denzler and Niebling (2023)</td></tr>
+</tbody></table></div>
+      </div>
+      <p class="note">The last row keeps the comparison fair: learned models win where patterns are complex and unforeseen. The claim the evidence supports is that their advantage is not guaranteed and has to be shown on the task, not that it never exists. Choudhary, Kejariwal and Orsini (2017) is a preprint: replace it with a peer-reviewed source on runtime if you find one. Wu and Keogh: cite the IEEE TKDE version (doi:10.1109/TKDE.2021.3112126) and check its year, volume and pages.</p>
+      <p class="flash" aria-live="polite" data-flash="t2d"></p>
+    </article>
+
+    <article class="plate" id="table-2-4">
+      <div class="meta">
+        <span class="num">Table 2.4</span><span class="chip draft">Draft</span><span>Section 2.6, beside the gap statement</span>
         <div class="actions"><button type="button" data-copy-table="t21" data-cap="ct21">Copy table</button><button type="button" data-copy-cap="ct21" data-flash="t21">Copy caption</button></div>
       </div>
       <div class="sheet">
-        <div class="cap" id="ct21"><b>Table 2.1:</b> How representative prior work covers the concerns EM Fusion combines. A dash means the concern does not apply to that work. Source: author.</div>
+        <div class="cap" id="ct21"><b>Table 2.4:</b> How representative prior work covers the concerns EM Fusion combines. A dash means the concern does not apply to that work. Source: author.</div>
         <div class="tscroll"><table class="acad grid" id="t21">
 <thead><tr><th>Work</th><th>Data</th><th>Combines sources</th><th>Detection against known ground truth</th><th>Generates explanation</th><th>Checks explanation against evidence</th><th>Human makes final call</th><th>Analyst utility measured</th></tr></thead>
 <tbody>
@@ -306,11 +658,11 @@ footer { font-size: 13.5px; color: var(--muted); }
 
   <!-- stages -->
   <g stroke="#333333" stroke-width="1" fill="#ffffff">
-    <rect x="26" y="24" width="124" height="56"/>
-    <rect x="172" y="24" width="124" height="56"/>
-    <rect x="318" y="24" width="124" height="56"/>
-    <rect x="464" y="24" width="124" height="56"/>
-    <rect x="610" y="24" width="124" height="56"/>
+    <rect x="26" y="24" width="124" height="56" fill="#eef0f2" stroke="#8a8a8a" stroke-width="1.2"/>
+    <rect x="172" y="24" width="124" height="56" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="318" y="24" width="124" height="56" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="464" y="24" width="124" height="56" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
+    <rect x="610" y="24" width="124" height="56" fill="#ece8fc" stroke="#6a4ce2" stroke-width="1.2"/>
   </g>
   <g text-anchor="middle" fill="#111111">
     <text x="88" y="48" font-size="12.5" font-weight="bold">Readings</text>
@@ -333,8 +685,8 @@ footer { font-size: 13.5px; color: var(--muted); }
 
   <!-- report card brackets -->
   <g fill="none" stroke="#555555" stroke-width="1.2">
-    <path d="M172,92 V102 H442 V92"/>
-    <path d="M464,92 V102 H734 V92"/>
+    <path d="M172,92 V102 H442 V92" fill="none" stroke="#257de0" stroke-width="1.6"/>
+    <path d="M464,92 V102 H734 V92" fill="none" stroke="#6a4ce2" stroke-width="1.6"/>
   </g>
   <g text-anchor="middle" fill="#111111">
     <text x="307" y="124" font-size="12.5" font-weight="bold">Evaluation model 1: detection</text>
@@ -464,8 +816,8 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="0" y="0" width="760" height="448" fill="#ffffff"/>
   <text x="20" y="22" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">As received: one OpenSky state vector</text>
   <text x="440" y="22" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">As stored: one canonical observation</text>
-  <line x1="20" y1="30" x2="290" y2="30" stroke="#333333" stroke-width="1"/>
-  <line x1="440" y1="30" x2="710" y2="30" stroke="#333333" stroke-width="1"/>
+  <line x1="20" y1="30" x2="290" y2="30" stroke="#8a8a8a" stroke-width="2"/>
+  <line x1="440" y1="30" x2="710" y2="30" stroke="#257de0" stroke-width="2"/>
   <text x="20" y="54" text-anchor="start" font-size="11" fill="#444444">time</text>
   <text x="290" y="54" text-anchor="end" font-size="11" font-weight="bold" fill="#111111">1656331200</text>
   <text x="20" y="75" text-anchor="start" font-size="11" fill="#444444">lat</text>
@@ -559,14 +911,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="710" y="390" text-anchor="end" font-size="11" font-weight="bold" fill="#111111">VALID</text>
   <text x="440" y="411" text-anchor="start" font-size="11" fill="#444444">provenance</text>
   <text x="710" y="411" text-anchor="end" font-size="11" font-weight="bold" fill="#111111">scenario run 1</text>
-  <path d="M432,296 h-6 V413 h6" fill="none" stroke="#555555" stroke-width="1"/>
+  <path d="M432,296 h-6 V413 h6" fill="none" stroke="#257de0" stroke-width="1.3"/>
   <text x="420" y="385" text-anchor="end" font-size="10.5" font-style="italic" fill="#444444">no source field:</text>
   <text x="420" y="399" text-anchor="end" font-size="10.5" font-style="italic" fill="#444444">added on the way in</text>
-  <path d="M720,43 h5 V88.5 h-5" fill="none" stroke="#777777" stroke-width="1"/>
+  <path d="M720,43 h5 V88.5 h-5" fill="none" stroke="#257de0" stroke-width="1.3"/>
   <text x="736" y="65.75" text-anchor="middle" font-size="10" fill="#555555" transform="rotate(90 736 65.75)">envelope</text>
-  <path d="M720,106 h5 V288 h-5" fill="none" stroke="#777777" stroke-width="1"/>
+  <path d="M720,106 h5 V288 h-5" fill="none" stroke="#257de0" stroke-width="1.3"/>
   <text x="736" y="197.0" text-anchor="middle" font-size="10" fill="#555555" transform="rotate(90 736 197.0)">track payload</text>
-  <path d="M720,295 h5 V414 h-5" fill="none" stroke="#777777" stroke-width="1"/>
+  <path d="M720,295 h5 V414 h-5" fill="none" stroke="#257de0" stroke-width="1.3"/>
   <text x="736" y="354.5" text-anchor="middle" font-size="10" fill="#555555" transform="rotate(90 736 354.5)">envelope</text>
 </svg>
         <figcaption class="cap" id="c42"><b>Figure 4.2:</b> One OpenSky report before and after the Data Abstraction Layer. Each field the system uses is mapped onto the canonical observation, with its unit in its name; the aircraft address and callsign become keyed pseudonyms, and the two update times become two staleness values. Four fields are not carried, and six envelope fields with no source equivalent are added on the way in. The real address, callsign and squawk are withheld, and the pseudonyms shown were made with a different key from the one the system uses. Source: author.</figcaption>
@@ -588,7 +940,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   </defs>
   <rect x="0" y="0" width="760" height="600" fill="#ffffff"/>
   <rect x="290" y="12" width="180" height="117.0" fill="#ffffff" stroke="#333333" stroke-width="1"/>
-  <rect x="290" y="12" width="180" height="22" fill="#e9e9e9" stroke="#333333" stroke-width="1"/>
+  <rect x="290" y="12" width="180" height="22" fill="#eef0f2" stroke="#333333" stroke-width="1"/>
   <text x="297" y="27" text-anchor="start" font-size="11.5" font-weight="bold" fill="#111111">scenario_runs</text>
   <text x="297" y="49" text-anchor="start" font-size="10.5" fill="#222222">id</text>
   <text x="464" y="49" text-anchor="end" font-size="9.5" font-weight="bold" fill="#555555">PK</text>
@@ -598,7 +950,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="297" y="107" text-anchor="start" font-size="10.5" fill="#222222">detection_policy</text>
   <text x="297" y="121.5" text-anchor="start" font-size="10.5" fill="#222222">started_at, completed_at</text>
   <rect x="10" y="186" width="140" height="175.0" fill="#ffffff" stroke="#333333" stroke-width="1"/>
-  <rect x="10" y="186" width="140" height="22" fill="#e9e9e9" stroke="#333333" stroke-width="1"/>
+  <rect x="10" y="186" width="140" height="22" fill="#e3eefb" stroke="#333333" stroke-width="1"/>
   <text x="17" y="201" text-anchor="start" font-size="11.5" font-weight="bold" fill="#111111">observations</text>
   <text x="17" y="223" text-anchor="start" font-size="10.5" fill="#222222">id</text>
   <text x="144" y="223" text-anchor="end" font-size="9.5" font-weight="bold" fill="#555555">PK</text>
@@ -613,7 +965,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="17" y="339" text-anchor="start" font-size="10.5" fill="#222222">payload (typed)</text>
   <text x="17" y="353.5" text-anchor="start" font-size="10.5" fill="#222222">location (point)</text>
   <rect x="160" y="186" width="140" height="131.5" fill="#ffffff" stroke="#333333" stroke-width="1"/>
-  <rect x="160" y="186" width="140" height="22" fill="#e9e9e9" stroke="#333333" stroke-width="1"/>
+  <rect x="160" y="186" width="140" height="22" fill="#e3eefb" stroke="#333333" stroke-width="1"/>
   <text x="167" y="201" text-anchor="start" font-size="11.5" font-weight="bold" fill="#111111">quarantined_records</text>
   <text x="167" y="223" text-anchor="start" font-size="10.5" fill="#222222">id</text>
   <text x="294" y="223" text-anchor="end" font-size="9.5" font-weight="bold" fill="#555555">PK</text>
@@ -625,7 +977,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="167" y="295.5" text-anchor="start" font-size="10.5" fill="#222222">reason</text>
   <text x="167" y="310" text-anchor="start" font-size="10.5" fill="#222222">created_at</text>
   <rect x="310" y="186" width="140" height="146.0" fill="#ffffff" stroke="#333333" stroke-width="1"/>
-  <rect x="310" y="186" width="140" height="22" fill="#e9e9e9" stroke="#333333" stroke-width="1"/>
+  <rect x="310" y="186" width="140" height="22" fill="#e3eefb" stroke="#333333" stroke-width="1"/>
   <text x="317" y="201" text-anchor="start" font-size="11.5" font-weight="bold" fill="#111111">detection_findings</text>
   <text x="317" y="223" text-anchor="start" font-size="10.5" fill="#222222">id</text>
   <text x="444" y="223" text-anchor="end" font-size="9.5" font-weight="bold" fill="#555555">PK</text>
@@ -638,7 +990,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="317" y="310" text-anchor="start" font-size="10.5" fill="#222222">details, policy</text>
   <text x="317" y="324.5" text-anchor="start" font-size="10.5" fill="#222222">location (point)</text>
   <rect x="460" y="186" width="140" height="160.5" fill="#ffffff" stroke="#333333" stroke-width="1"/>
-  <rect x="460" y="186" width="140" height="22" fill="#e9e9e9" stroke="#333333" stroke-width="1"/>
+  <rect x="460" y="186" width="140" height="22" fill="#e3eefb" stroke="#333333" stroke-width="1"/>
   <text x="467" y="201" text-anchor="start" font-size="11.5" font-weight="bold" fill="#111111">evidence_bundles</text>
   <text x="467" y="223" text-anchor="start" font-size="10.5" fill="#222222">id</text>
   <text x="594" y="223" text-anchor="end" font-size="9.5" font-weight="bold" fill="#555555">PK</text>
@@ -683,7 +1035,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   <path d="M544,410 L550,400 L556,410 M550,410 V400" fill="none" stroke="#333333" stroke-width="1.1"/>
   <text x="560" y="376.5" text-anchor="start" font-size="10" font-style="italic" fill="#444444">appended, never replaced</text>
   <rect x="460" y="410" width="180" height="175.0" fill="#ffffff" stroke="#333333" stroke-width="1"/>
-  <rect x="460" y="410" width="180" height="22" fill="#e9e9e9" stroke="#333333" stroke-width="1"/>
+  <rect x="460" y="410" width="180" height="22" fill="#ece8fc" stroke="#333333" stroke-width="1"/>
   <text x="467" y="425" text-anchor="start" font-size="11.5" font-weight="bold" fill="#111111">hypotheses</text>
   <text x="467" y="447" text-anchor="start" font-size="10.5" fill="#222222">id</text>
   <text x="634" y="447" text-anchor="end" font-size="9.5" font-weight="bold" fill="#555555">PK</text>
@@ -698,7 +1050,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="467" y="563" text-anchor="start" font-size="10.5" fill="#222222">grounding_passed</text>
   <text x="467" y="577.5" text-anchor="start" font-size="10.5" fill="#222222">status</text>
   <rect x="250" y="450" width="150" height="102.5" fill="#ffffff" stroke="#333333" stroke-width="1"/>
-  <rect x="250" y="450" width="150" height="22" fill="#e9e9e9" stroke="#333333" stroke-width="1"/>
+  <rect x="250" y="450" width="150" height="22" fill="#d4f4ea" stroke="#333333" stroke-width="1"/>
   <text x="257" y="465" text-anchor="start" font-size="11.5" font-weight="bold" fill="#111111">analyst_feedback</text>
   <text x="257" y="487" text-anchor="start" font-size="10.5" fill="#222222">id</text>
   <text x="394" y="487" text-anchor="end" font-size="9.5" font-weight="bold" fill="#555555">PK</text>
@@ -750,13 +1102,13 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="220" y="60" width="80" height="48" fill="#ffffff" stroke="#333333" stroke-width="1"/>
   <text x="260" y="80" text-anchor="middle" font-size="11" fill="#111111">Channel 2</text>
   <text x="260" y="97" text-anchor="middle" font-size="10.5" fill="#444444">1571.42</text>
-  <rect x="300" y="60" width="80" height="48" fill="#eeeeee" stroke="#333333" stroke-width="1"/>
+  <rect x="300" y="60" width="80" height="48" fill="#e3eefb" stroke="#333333" stroke-width="1"/>
   <text x="340" y="80" text-anchor="middle" font-size="11" fill="#111111">Channel 3</text>
   <text x="340" y="97" text-anchor="middle" font-size="10.5" fill="#444444">1573.42</text>
-  <rect x="380" y="60" width="80" height="48" fill="#cfcfcf" stroke="#333333" stroke-width="1.6"/>
+  <rect x="380" y="60" width="80" height="48" fill="#c4dcf7" stroke="#257de0" stroke-width="1.8"/>
   <text x="420" y="80" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Channel 4</text>
   <text x="420" y="97" text-anchor="middle" font-size="10.5" fill="#444444">1575.42</text>
-  <rect x="460" y="60" width="80" height="48" fill="#eeeeee" stroke="#333333" stroke-width="1"/>
+  <rect x="460" y="60" width="80" height="48" fill="#e3eefb" stroke="#333333" stroke-width="1"/>
   <text x="500" y="80" text-anchor="middle" font-size="11" fill="#111111">Channel 5</text>
   <text x="500" y="97" text-anchor="middle" font-size="10.5" fill="#444444">1577.42</text>
   <rect x="540" y="60" width="80" height="48" fill="#ffffff" stroke="#333333" stroke-width="1"/>
@@ -810,19 +1162,19 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="327.1" y="457.1" text-anchor="middle" font-size="9.5" fill="#444444">54 km</text>
   <circle cx="256.9" cy="380.5" r="87.5" fill="none" stroke="#777777" stroke-width="1.1" stroke-dasharray="5 3"/>
   <text x="319.9" y="313.5" text-anchor="start" font-size="10" font-style="italic" fill="#444444">70 km</text>
-  <circle cx="138.3" cy="282.7" r="4.5" fill="#111111"/>
+  <circle cx="138.3" cy="282.7" r="4.5" fill="#257de0"/>
   <text x="129.3" y="286.7" text-anchor="end" font-size="10.5" fill="#111111">RF-01 Schiphol</text>
-  <circle cx="109.8" cy="331.5" r="4.5" fill="#111111"/>
+  <circle cx="109.8" cy="331.5" r="4.5" fill="#257de0"/>
   <text x="100.8" y="335.5" text-anchor="end" font-size="10.5" fill="#111111">RF-02 Rotterdam</text>
-  <circle cx="203.8" cy="262.0" r="4.5" fill="#111111"/>
+  <circle cx="203.8" cy="262.0" r="4.5" fill="#257de0"/>
   <text x="212.8" y="266" text-anchor="start" font-size="10.5" fill="#111111">RF-03 Lelystad</text>
-  <circle cx="190.7" cy="401.6" r="4.5" fill="#111111"/>
+  <circle cx="190.7" cy="401.6" r="4.5" fill="#257de0"/>
   <text x="181.7" y="405.6" text-anchor="end" font-size="10.5" fill="#111111">RF-04 Eindhoven</text>
-  <circle cx="256.9" cy="380.5" r="4.5" fill="#111111"/>
+  <circle cx="256.9" cy="380.5" r="4.5" fill="#257de0"/>
   <text x="265.9" y="374.5" text-anchor="start" font-size="10.5" fill="#111111">RF-05 Weeze</text>
-  <circle cx="310.8" cy="423.8" r="4.5" fill="#111111"/>
+  <circle cx="310.8" cy="423.8" r="4.5" fill="#257de0"/>
   <text x="319.8" y="427.8" text-anchor="start" font-size="10.5" fill="#111111">RF-06 Dusseldorf</text>
-  <circle cx="343.3" cy="482.3" r="4.5" fill="#111111"/>
+  <circle cx="343.3" cy="482.3" r="4.5" fill="#257de0"/>
   <text x="352.3" y="486.3" text-anchor="start" font-size="10.5" fill="#111111">RF-07 Koln-Bonn</text>
   <text x="480" y="262" text-anchor="start" font-size="11" font-weight="bold" fill="#111111">Neighbours of each receiver</text>
   <text x="480" y="280" text-anchor="start" font-size="10.5" fill="#222222">RF-01: RF-02, RF-03</text>
@@ -839,7 +1191,7 @@ footer { font-size: 13.5px; color: var(--muted); }
 </svg>
         <figcaption class="cap" id="c44"><b>Figure 4.4:</b> The synthetic receiver network. (a) Each receiver reports eight adjacent 2 MHz channels, one centred on GPS L1, so a deviation on one channel can be compared with its neighbours in frequency. (b) Receivers within 70 km of each other are neighbours in distance, so a deviation on one receiver can be compared with the receivers around it, and an interference zone can contain some receivers and exclude others. Source: author.</figcaption>
       </figure>
-      <p class="note">Exported to <code>docs/thesis_figures/fig-4-4.png</code> and <code>fig-4-4.svg</code>. From <code>rf_layout.json</code>; distances are great-circle, as the layout computes them. Panel b is to scale with north up, and replaces nothing in Appendix C: the corpus box (Figure C.1) still shows where the network sits.</p>
+      <p class="note">Exported to <code>docs/thesis_figures/fig-4-4.png</code> and <code>fig-4-4.svg</code>. From <code>rf_layout.json</code>; distances are great-circle, as the layout computes them. Panel b is to scale with north up, and replaces nothing in Appendix C: the study area (Figure C.1) still shows where the network sits.</p>
       <p class="flash" aria-live="polite" data-flash="f44"></p>
     </article>
     <article class="plate" id="figure-4-5">
@@ -855,18 +1207,18 @@ footer { font-size: 13.5px; color: var(--muted); }
     </marker>
   </defs>
   <rect x="0" y="0" width="760" height="440" fill="#ffffff"/>
-  <rect x="170" y="12" width="300" height="58" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="170" y="12" width="300" height="58" fill="#fde7dc" stroke="#f47230" stroke-width="1.2"/>
   <text x="320" y="30.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Off-normal readings</text>
   <text x="320" y="47" text-anchor="middle" font-size="10.5" fill="#444444">a channel more than 6 dB above its receiver&#x27;s</text>
   <text x="320" y="60.5" text-anchor="middle" font-size="10.5" fill="#444444">own baseline, for at least 10 s</text>
   <path d="M320,70 L320,97" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah45)"/>
-  <rect x="170" y="98" width="300" height="64" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="170" y="98" width="300" height="64" fill="#ffffff" stroke="#257de0" stroke-width="1.2"/>
   <text x="320" y="118.75" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">1. One receiver off-normal,</text>
   <text x="320" y="133.75" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">its neighbours normal?</text>
   <text x="320" y="150.25" text-anchor="middle" font-size="10.5" fill="#444444">the sensor fault rule</text>
   <path d="M470,130 L539,130" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah45)"/>
   <text x="505" y="124" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">yes</text>
-  <rect x="540" y="98" width="210" height="64" fill="#f0f0f0" stroke="#333333" stroke-width="1"/>
+  <rect x="540" y="98" width="210" height="64" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
   <text x="645" y="126.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Sensor fault</text>
   <text x="645" y="142.75" text-anchor="middle" font-size="10.5" fill="#444444">that receiver is broken</text>
   <path d="M320,162 L320,189" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah45)"/>
@@ -882,19 +1234,19 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="645" y="234.75" text-anchor="middle" font-size="10.5" fill="#777777">we are not hearing aircraft here</text>
   <path d="M320,254 L320,281" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah45)"/>
   <text x="328" y="272" text-anchor="start" font-size="10.5" font-style="italic" fill="#444444">no</text>
-  <rect x="170" y="282" width="300" height="64" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="170" y="282" width="300" height="64" fill="#ffffff" stroke="#257de0" stroke-width="1.2"/>
   <text x="320" y="302.75" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">3. Several receivers off-normal</text>
   <text x="320" y="317.75" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">together, in one zone?</text>
   <text x="320" y="334.25" text-anchor="middle" font-size="10.5" fill="#444444">the fusion rule</text>
   <path d="M470,314 L539,314" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah45)"/>
   <text x="505" y="308" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">yes</text>
-  <rect x="540" y="282" width="210" height="64" fill="#f0f0f0" stroke="#333333" stroke-width="1"/>
+  <rect x="540" y="282" width="210" height="64" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
   <text x="645" y="303.5" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Possible interference zone</text>
   <text x="645" y="320" text-anchor="middle" font-size="10.5" fill="#444444">aircraft evidence attached</text>
   <text x="645" y="333.5" text-anchor="middle" font-size="10.5" fill="#444444">as corroboration where measurable</text>
   <path d="M320,346 L320,373" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah45)"/>
   <text x="328" y="364" text-anchor="start" font-size="10.5" font-style="italic" fill="#444444">no</text>
-  <rect x="170" y="374" width="300" height="52" fill="#f0f0f0" stroke="#333333" stroke-width="1"/>
+  <rect x="170" y="374" width="300" height="52" fill="#eef0f2" stroke="#8a8a8a" stroke-width="1.2"/>
   <text x="320" y="396.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Nothing reported</text>
   <text x="320" y="412.75" text-anchor="middle" font-size="10.5" fill="#444444">the pass records that it looked</text>
   <path d="M150,104 L150,340" fill="none" stroke="#555555" stroke-width="1.1" marker-end="url(#ah45)"/>
@@ -945,31 +1297,31 @@ footer { font-size: 13.5px; color: var(--muted); }
     </marker>
   </defs>
   <rect x="0" y="0" width="760" height="420" fill="#ffffff"/>
-  <rect x="6" y="40" width="112" height="70" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="6" y="40" width="112" height="70" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
   <text x="62" y="64.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Evidence</text>
   <text x="62" y="79.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">bundle</text>
   <text x="62" y="94.75" text-anchor="middle" font-size="10" fill="#444444">one reported claim</text>
-  <rect x="133" y="40" width="112" height="70" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="133" y="40" width="112" height="70" fill="#ffffff" stroke="#257de0" stroke-width="1.2"/>
   <text x="189" y="58" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">What leaves</text>
   <text x="189" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">the machine</text>
   <text x="189" y="88.5" text-anchor="middle" font-size="10" fill="#444444">pseudonyms only,</text>
   <text x="189" y="101" text-anchor="middle" font-size="10" fill="#444444">no positions</text>
-  <rect x="260" y="40" width="112" height="70" fill="#f0f0f0" stroke="#333333" stroke-width="1"/>
+  <rect x="260" y="40" width="112" height="70" fill="#ece8fc" stroke="#6a4ce2" stroke-width="1.6"/>
   <text x="316" y="58" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Hosted</text>
   <text x="316" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">AI model</text>
   <text x="316" y="88.5" text-anchor="middle" font-size="10" fill="#444444">schema-constrained,</text>
   <text x="316" y="101" text-anchor="middle" font-size="10" fill="#444444">temperature 0</text>
-  <rect x="387" y="40" width="112" height="70" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="387" y="40" width="112" height="70" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.2"/>
   <text x="443" y="58" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Schema</text>
   <text x="443" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">check</text>
   <text x="443" y="88.5" text-anchor="middle" font-size="10" fill="#444444">is the reply</text>
   <text x="443" y="101" text-anchor="middle" font-size="10" fill="#444444">well formed?</text>
-  <rect x="514" y="40" width="112" height="70" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="514" y="40" width="112" height="70" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.2"/>
   <text x="570" y="58" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Grounding</text>
   <text x="570" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">check</text>
   <text x="570" y="88.5" text-anchor="middle" font-size="10" fill="#444444">does each citation</text>
   <text x="570" y="101" text-anchor="middle" font-size="10" fill="#444444">exist in the bundle?</text>
-  <rect x="641" y="40" width="112" height="70" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="641" y="40" width="112" height="70" fill="#ffffff" stroke="#6a4ce2" stroke-width="1.6"/>
   <text x="697" y="58" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Stored</text>
   <text x="697" y="73" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">hypothesis</text>
   <text x="697" y="88.5" text-anchor="middle" font-size="10" fill="#444444">appended, with model,</text>
@@ -984,14 +1336,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <path d="M570,110 L570,151" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah46)"/>
   <text x="437" y="136" text-anchor="end" font-size="10.5" font-style="italic" fill="#444444">malformed</text>
   <text x="576" y="136" text-anchor="start" font-size="10.5" font-style="italic" fill="#444444">ungrounded</text>
-  <rect x="397" y="152" width="203" height="46" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="397" y="152" width="203" height="46" fill="#fde7dc" stroke="#f47230" stroke-width="1.2"/>
   <text x="498.5" y="171.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Refused: try again</text>
   <text x="498.5" y="187.75" text-anchor="middle" font-size="10.5" fill="#444444">up to two attempts in all</text>
   <path d="M397,175 L338,175 L338,111" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah46)"/>
   <text x="367.5" y="169" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">attempt 2</text>
   <path d="M498.5,198 L498.5,249" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah46)"/>
   <text x="506.5" y="224" text-anchor="start" font-size="10.5" font-style="italic" fill="#444444">second attempt also refused</text>
-  <rect x="397" y="250" width="203" height="46" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="397" y="250" width="203" height="46" fill="#e3eefb" stroke="#257de0" stroke-width="1.2"/>
   <text x="498.5" y="269.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Template generator</text>
   <text x="498.5" y="285.75" text-anchor="middle" font-size="10.5" fill="#444444">writes it instead; reason recorded</text>
   <path d="M600,273 L697,273 L697,111" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah46)"/>
@@ -1001,14 +1353,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="691" y="202" text-anchor="end" font-size="10.5" font-style="italic" fill="#444444">then stored</text>
   <path d="M294,110 L294,249" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah46)"/>
   <text x="288" y="136" text-anchor="end" font-size="10.5" font-style="italic" fill="#444444">unreachable</text>
-  <rect x="153" y="250" width="210" height="46" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="153" y="250" width="210" height="46" fill="#fde7dc" stroke="#f47230" stroke-width="1.2"/>
   <text x="258" y="269.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">Provider unreachable</text>
   <text x="258" y="285.75" text-anchor="middle" font-size="10" fill="#444444">counted against the budget, not retried</text>
   <path d="M258,296 L258,339" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah46)"/>
-  <rect x="153" y="340" width="210" height="46" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="153" y="340" width="210" height="46" fill="#eef0f2" stroke="#8a8a8a" stroke-width="1.2"/>
   <text x="258" y="359.25" text-anchor="middle" font-size="12" font-weight="bold" fill="#111111">No hypothesis</text>
   <text x="258" y="375.75" text-anchor="middle" font-size="10.5" fill="#444444">the bundle is shown unexplained</text>
-  <rect x="6" y="400" width="18" height="12" fill="#f0f0f0" stroke="#333333" stroke-width="1"/>
+  <rect x="6" y="400" width="18" height="12" fill="#ece8fc" stroke="#6a4ce2" stroke-width="1.2"/>
   <text x="30" y="410" text-anchor="start" font-size="10.5" fill="#444444">outside the machine</text>
 </svg>
         <figcaption class="cap" id="c46"><b>Figure 4.6:</b> The hypothesis layer, from evidence bundle to stored hypothesis. A refused reply is tried once more and then replaced by the template generator, with the reason recorded. An unreachable provider takes a different route: the call is counted against the budget and nothing replaces it, so the conclusion is shown unexplained rather than explained by a substitute. Source: author.</figcaption>
@@ -1044,63 +1396,63 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="0" y="0" width="760" height="468" fill="#ffffff"/>
   <text x="20" y="22" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">(a) Across the channels of one receiver</text>
   <text x="140" y="48" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111111">Quiet</text>
-  <rect x="40.0" y="134" width="19.8" height="22" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="40.0" y="134" width="19.8" height="22" fill="#c4c9d1" rx="2"/>
   <text x="49.9" y="170" text-anchor="middle" font-size="10" fill="#444444">0</text>
-  <rect x="65.8" y="130" width="19.8" height="26" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="65.8" y="130" width="19.8" height="26" fill="#c4c9d1" rx="2"/>
   <text x="75.6" y="170" text-anchor="middle" font-size="10" fill="#444444">1</text>
-  <rect x="91.5" y="135" width="19.8" height="21" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="91.5" y="135" width="19.8" height="21" fill="#c4c9d1" rx="2"/>
   <text x="101.4" y="170" text-anchor="middle" font-size="10" fill="#444444">2</text>
-  <rect x="117.2" y="131" width="19.8" height="25" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="117.2" y="131" width="19.8" height="25" fill="#c4c9d1" rx="2"/>
   <text x="127.1" y="170" text-anchor="middle" font-size="10" fill="#444444">3</text>
-  <rect x="143.0" y="132" width="19.8" height="24" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="143.0" y="132" width="19.8" height="24" fill="#c4c9d1" rx="2"/>
   <text x="152.9" y="170" text-anchor="middle" font-size="10" fill="#444444">4</text>
-  <rect x="168.8" y="134" width="19.8" height="22" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="168.8" y="134" width="19.8" height="22" fill="#c4c9d1" rx="2"/>
   <text x="178.6" y="170" text-anchor="middle" font-size="10" fill="#444444">5</text>
-  <rect x="194.5" y="129" width="19.8" height="27" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="194.5" y="129" width="19.8" height="27" fill="#c4c9d1" rx="2"/>
   <text x="204.4" y="170" text-anchor="middle" font-size="10" fill="#444444">6</text>
-  <rect x="220.2" y="133" width="19.8" height="23" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="220.2" y="133" width="19.8" height="23" fill="#c4c9d1" rx="2"/>
   <text x="230.1" y="170" text-anchor="middle" font-size="10" fill="#444444">7</text>
   <line x1="34" y1="156" x2="246" y2="156" stroke="#333333" stroke-width="1"/>
   <line x1="34" y1="120" x2="246" y2="120" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="140" y="190" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">nothing above the threshold</text>
   <text x="140" y="206" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Nothing to report</text>
   <text x="380" y="48" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111111">One channel raised, alone</text>
-  <rect x="280.0" y="134" width="19.8" height="22" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="280.0" y="134" width="19.8" height="22" fill="#c4c9d1" rx="2"/>
   <text x="289.9" y="170" text-anchor="middle" font-size="10" fill="#444444">0</text>
-  <rect x="305.8" y="130" width="19.8" height="26" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="305.8" y="130" width="19.8" height="26" fill="#c4c9d1" rx="2"/>
   <text x="315.6" y="170" text-anchor="middle" font-size="10" fill="#444444">1</text>
-  <rect x="331.5" y="135" width="19.8" height="21" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="331.5" y="135" width="19.8" height="21" fill="#c4c9d1" rx="2"/>
   <text x="341.4" y="170" text-anchor="middle" font-size="10" fill="#444444">2</text>
-  <rect x="357.2" y="131" width="19.8" height="25" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="357.2" y="131" width="19.8" height="25" fill="#c4c9d1" rx="2"/>
   <text x="367.1" y="170" text-anchor="middle" font-size="10" fill="#444444">3</text>
-  <rect x="383.0" y="72" width="19.8" height="84" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="383.0" y="72" width="19.8" height="84" fill="#f47230" rx="2"/>
   <text x="392.9" y="170" text-anchor="middle" font-size="10" fill="#444444">4</text>
-  <rect x="408.8" y="134" width="19.8" height="22" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="408.8" y="134" width="19.8" height="22" fill="#c4c9d1" rx="2"/>
   <text x="418.6" y="170" text-anchor="middle" font-size="10" fill="#444444">5</text>
-  <rect x="434.5" y="129" width="19.8" height="27" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="434.5" y="129" width="19.8" height="27" fill="#c4c9d1" rx="2"/>
   <text x="444.4" y="170" text-anchor="middle" font-size="10" fill="#444444">6</text>
-  <rect x="460.2" y="133" width="19.8" height="23" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="460.2" y="133" width="19.8" height="23" fill="#c4c9d1" rx="2"/>
   <text x="470.1" y="170" text-anchor="middle" font-size="10" fill="#444444">7</text>
   <line x1="274" y1="156" x2="486" y2="156" stroke="#333333" stroke-width="1"/>
   <line x1="274" y1="120" x2="486" y2="120" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="380" y="190" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">the channels either side stayed quiet</text>
   <text x="380" y="206" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Suspect the receiver</text>
   <text x="620" y="48" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111111">A channel and its neighbours</text>
-  <rect x="520.0" y="134" width="19.8" height="22" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="520.0" y="134" width="19.8" height="22" fill="#c4c9d1" rx="2"/>
   <text x="529.9" y="170" text-anchor="middle" font-size="10" fill="#444444">0</text>
-  <rect x="545.8" y="130" width="19.8" height="26" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="545.8" y="130" width="19.8" height="26" fill="#c4c9d1" rx="2"/>
   <text x="555.6" y="170" text-anchor="middle" font-size="10" fill="#444444">1</text>
-  <rect x="571.5" y="112" width="19.8" height="44" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="571.5" y="112" width="19.8" height="44" fill="#f47230" rx="2"/>
   <text x="581.4" y="170" text-anchor="middle" font-size="10" fill="#444444">2</text>
-  <rect x="597.2" y="90" width="19.8" height="66" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="597.2" y="90" width="19.8" height="66" fill="#f47230" rx="2"/>
   <text x="607.1" y="170" text-anchor="middle" font-size="10" fill="#444444">3</text>
-  <rect x="623.0" y="72" width="19.8" height="84" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="623.0" y="72" width="19.8" height="84" fill="#f47230" rx="2"/>
   <text x="632.9" y="170" text-anchor="middle" font-size="10" fill="#444444">4</text>
-  <rect x="648.8" y="93" width="19.8" height="63" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="648.8" y="93" width="19.8" height="63" fill="#f47230" rx="2"/>
   <text x="658.6" y="170" text-anchor="middle" font-size="10" fill="#444444">5</text>
-  <rect x="674.5" y="114" width="19.8" height="42" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="674.5" y="114" width="19.8" height="42" fill="#f47230" rx="2"/>
   <text x="684.4" y="170" text-anchor="middle" font-size="10" fill="#444444">6</text>
-  <rect x="700.2" y="133" width="19.8" height="23" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="700.2" y="133" width="19.8" height="23" fill="#c4c9d1" rx="2"/>
   <text x="710.1" y="170" text-anchor="middle" font-size="10" fill="#444444">7</text>
   <line x1="514" y1="156" x2="726" y2="156" stroke="#333333" stroke-width="1"/>
   <line x1="514" y1="120" x2="726" y2="120" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
@@ -1108,39 +1460,39 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="620" y="206" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Suspect a real emission</text>
   <text x="20" y="248" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">(b) Across neighbouring receivers, on one channel</text>
   <text x="140" y="274" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111111">Quiet</text>
-  <rect x="40.0" y="358" width="38.0" height="24" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="40.0" y="358" width="38.0" height="24" fill="#c4c9d1" rx="2"/>
   <text x="59" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-04</text>
-  <rect x="94.0" y="360" width="38.0" height="22" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="94.0" y="360" width="38.0" height="22" fill="#c4c9d1" rx="2"/>
   <text x="113" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-05</text>
-  <rect x="148.0" y="356" width="38.0" height="26" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="148.0" y="356" width="38.0" height="26" fill="#c4c9d1" rx="2"/>
   <text x="167" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-06</text>
-  <rect x="202.0" y="359" width="38.0" height="23" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="202.0" y="359" width="38.0" height="23" fill="#c4c9d1" rx="2"/>
   <text x="221" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-07</text>
   <line x1="34" y1="382" x2="246" y2="382" stroke="#333333" stroke-width="1"/>
   <line x1="34" y1="346" x2="246" y2="346" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="140" y="416" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">nothing above the threshold</text>
   <text x="140" y="432" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Nothing to report</text>
   <text x="380" y="274" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111111">One receiver raised, alone</text>
-  <rect x="280.0" y="358" width="38.0" height="24" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="280.0" y="358" width="38.0" height="24" fill="#c4c9d1" rx="2"/>
   <text x="299" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-04</text>
-  <rect x="334.0" y="298" width="38.0" height="84" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="334.0" y="298" width="38.0" height="84" fill="#f47230" rx="2"/>
   <text x="353" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-05</text>
-  <rect x="388.0" y="356" width="38.0" height="26" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="388.0" y="356" width="38.0" height="26" fill="#c4c9d1" rx="2"/>
   <text x="407" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-06</text>
-  <rect x="442.0" y="359" width="38.0" height="23" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="442.0" y="359" width="38.0" height="23" fill="#c4c9d1" rx="2"/>
   <text x="461" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-07</text>
   <line x1="274" y1="382" x2="486" y2="382" stroke="#333333" stroke-width="1"/>
   <line x1="274" y1="346" x2="486" y2="346" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="380" y="416" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">its neighbours stayed quiet</text>
   <text x="380" y="432" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Suspect the receiver</text>
   <text x="620" y="274" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#111111">A receiver and its neighbours</text>
-  <rect x="520.0" y="320" width="38.0" height="62" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="520.0" y="320" width="38.0" height="62" fill="#f47230" rx="2"/>
   <text x="539" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-04</text>
-  <rect x="574.0" y="298" width="38.0" height="84" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="574.0" y="298" width="38.0" height="84" fill="#f47230" rx="2"/>
   <text x="593" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-05</text>
-  <rect x="628.0" y="316" width="38.0" height="66" fill="#5a5a5a" stroke="#333333" stroke-width="1"/>
+  <rect x="628.0" y="316" width="38.0" height="66" fill="#f47230" rx="2"/>
   <text x="647" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-06</text>
-  <rect x="682.0" y="359" width="38.0" height="23" fill="#ffffff" stroke="#333333" stroke-width="1"/>
+  <rect x="682.0" y="359" width="38.0" height="23" fill="#c4c9d1" rx="2"/>
   <text x="701" y="396" text-anchor="middle" font-size="10" fill="#444444">RF-07</text>
   <line x1="514" y1="382" x2="726" y2="382" stroke="#333333" stroke-width="1"/>
   <line x1="514" y1="346" x2="726" y2="346" stroke="#888888" stroke-width="1" stroke-dasharray="4 3"/>
@@ -1224,49 +1576,49 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="0" y="0" width="760" height="330" fill="#ffffff"/>
   <text x="20" y="58" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Completed run</text>
   <text x="20" y="73" text-anchor="start" font-size="10.5" fill="#444444">every batch stored</text>
-  <rect x="120" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="120" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="139" y="95" text-anchor="middle" font-size="10" fill="#444444">1</text>
-  <rect x="162" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="162" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="181" y="95" text-anchor="middle" font-size="10" fill="#444444">2</text>
-  <rect x="204" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="204" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="223" y="95" text-anchor="middle" font-size="10" fill="#444444">3</text>
-  <rect x="246" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="246" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="265" y="95" text-anchor="middle" font-size="10" fill="#444444">4</text>
-  <rect x="288" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="288" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="307" y="95" text-anchor="middle" font-size="10" fill="#444444">5</text>
-  <rect x="330" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="330" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="349" y="95" text-anchor="middle" font-size="10" fill="#444444">6</text>
-  <rect x="372" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="372" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="391" y="95" text-anchor="middle" font-size="10" fill="#444444">7</text>
-  <rect x="414" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="414" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="433" y="95" text-anchor="middle" font-size="10" fill="#444444">8</text>
-  <rect x="456" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="456" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="475" y="95" text-anchor="middle" font-size="10" fill="#444444">9</text>
-  <rect x="498" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="498" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="517" y="95" text-anchor="middle" font-size="10" fill="#444444">10</text>
-  <rect x="540" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="540" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="559" y="95" text-anchor="middle" font-size="10" fill="#444444">11</text>
-  <rect x="582" y="40" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="582" y="40" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="601" y="95" text-anchor="middle" font-size="10" fill="#444444">12</text>
-  <rect x="634" y="44" width="16" height="32" fill="#111111"/>
+  <rect x="634" y="44" width="16" height="32" fill="#257de0"/>
   <text x="656" y="58" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">completion</text>
   <text x="656" y="72" text-anchor="start" font-size="10.5" fill="#444444">stamp written</text>
   <text x="20" y="158" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Interrupted run</text>
   <text x="20" y="173" text-anchor="start" font-size="10.5" fill="#444444">stored batches stay</text>
-  <rect x="120" y="140" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="120" y="140" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="139" y="195" text-anchor="middle" font-size="10" fill="#444444">1</text>
-  <rect x="162" y="140" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="162" y="140" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="181" y="195" text-anchor="middle" font-size="10" fill="#444444">2</text>
-  <rect x="204" y="140" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="204" y="140" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="223" y="195" text-anchor="middle" font-size="10" fill="#444444">3</text>
-  <rect x="246" y="140" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="246" y="140" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="265" y="195" text-anchor="middle" font-size="10" fill="#444444">4</text>
-  <rect x="288" y="140" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="288" y="140" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="307" y="195" text-anchor="middle" font-size="10" fill="#444444">5</text>
-  <rect x="330" y="140" width="38" height="40" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="330" y="140" width="38" height="40" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="349" y="195" text-anchor="middle" font-size="10" fill="#444444">6</text>
-  <rect x="372" y="140" width="38" height="40" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <path d="M382,150 L400,170 M400,150 L382,170" stroke="#111111" stroke-width="1.6"/>
+  <rect x="372" y="140" width="38" height="40" fill="#fde7dc" stroke="#f47230" stroke-width="1.8"/>
+  <path d="M382,150 L400,170 M400,150 L382,170" stroke="#f47230" stroke-width="1.8"/>
   <text x="391" y="195" text-anchor="middle" font-size="10" fill="#444444">7</text>
   <rect x="414" y="140" width="38" height="40" fill="#ffffff" stroke="#9a9a9a" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="433" y="195" text-anchor="middle" font-size="10" fill="#444444">8</text>
@@ -1293,10 +1645,10 @@ footer { font-size: 13.5px; color: var(--muted); }
   <line x1="620" y1="222" x2="620" y2="227" stroke="#333333" stroke-width="1"/>
   <text x="620" y="241" text-anchor="middle" font-size="10" fill="#444444">60 min</text>
   <text x="370" y="262" text-anchor="middle" font-size="10.5" fill="#444444">The replayed hour, in five-minute batches, each stored all or nothing</text>
-  <rect x="20" y="282" width="18" height="12" fill="#d9d9d9" stroke="#333333" stroke-width="1"/>
+  <rect x="20" y="282" width="18" height="12" fill="#e3eefb" stroke="#257de0" stroke-width="1"/>
   <text x="44" y="292" text-anchor="start" font-size="10.5" fill="#444444">stored</text>
-  <rect x="110" y="282" width="18" height="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <path d="M113,284 L125,292 M125,284 L113,292" stroke="#111111" stroke-width="1.3"/>
+  <rect x="110" y="282" width="18" height="12" fill="#fde7dc" stroke="#f47230" stroke-width="1.6"/>
+  <path d="M113,284 L125,292 M125,284 L113,292" stroke="#f47230" stroke-width="1.3"/>
   <text x="134" y="292" text-anchor="start" font-size="10.5" fill="#444444">failed, nothing from it stored</text>
   <rect x="330" y="282" width="18" height="12" fill="#ffffff" stroke="#9a9a9a" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="354" y="292" text-anchor="start" font-size="10.5" fill="#444444">never run</text>
@@ -1324,16 +1676,16 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="20" y="89" text-anchor="start" font-size="10.5" fill="#444444">both clocks at the present</text>
   <line x1="150" y1="70" x2="700" y2="70" stroke="#bbbbbb" stroke-width="1"/>
   <rect x="691.6" y="64" width="12" height="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <circle cx="700.0" cy="70" r="6" fill="#111111"/>
+  <circle cx="700.0" cy="70" r="6" fill="#257de0"/>
   <line x1="700" y1="56" x2="700" y2="84" stroke="#111111" stroke-width="1.4"/>
   <text x="686" y="92" text-anchor="end" font-size="10.5" fill="#444444">contact 0.00 s, position 1.06 s</text>
   <text x="20" y="174" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Degraded report</text>
   <text x="20" y="189" text-anchor="start" font-size="10.5" fill="#444444">airborne, 10,607 m</text>
   <line x1="150" y1="170" x2="700" y2="170" stroke="#bbbbbb" stroke-width="1"/>
-  <rect x="221.0" y="164" width="475.9" height="12" fill="#e6e6e6" stroke="none"/>
+  <rect x="221.0" y="164" width="475.9" height="12" fill="#fde7dc" stroke="none"/>
   <text x="458.974" y="158" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">209 s between the two clocks</text>
   <rect x="215.0" y="164" width="12" height="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
-  <circle cx="696.9" cy="170" r="6" fill="#111111"/>
+  <circle cx="696.9" cy="170" r="6" fill="#257de0"/>
   <line x1="700" y1="156" x2="700" y2="184" stroke="#111111" stroke-width="1.4"/>
   <text x="211.042" y="196" text-anchor="start" font-size="10.5" fill="#444444">position last updated 209 s ago</text>
   <text x="682.906" y="196" text-anchor="end" font-size="10.5" fill="#444444">heard 1.35 s ago</text>
@@ -1348,7 +1700,7 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="562.5" y="245" text-anchor="middle" font-size="10" fill="#444444">60 s before</text>
   <line x1="700.0" y1="226" x2="700.0" y2="231" stroke="#333333" stroke-width="1"/>
   <text x="700" y="245" text-anchor="middle" font-size="10" fill="#444444">report</text>
-  <circle cx="26" cy="276" r="6" fill="#111111"/>
+  <circle cx="26" cy="276" r="6" fill="#257de0"/>
   <text x="38" y="280" text-anchor="start" font-size="10.5" fill="#444444">last contact: when the aircraft was last heard at all</text>
   <rect x="380" y="270" width="12" height="12" fill="#ffffff" stroke="#111111" stroke-width="1.6"/>
   <text x="398" y="280" text-anchor="start" font-size="10.5" fill="#444444">last position update: how old the coordinate is</text>
@@ -1374,14 +1726,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="20" y="94" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Gap in reporting</text>
   <text x="20" y="109" text-anchor="start" font-size="10.5" fill="#444444">the aircraft goes silent</text>
   <line x1="150" y1="90" x2="720" y2="90" stroke="#bbbbbb" stroke-width="1"/>
-  <rect x="175" y="85" width="10" height="10" fill="#111111"/>
-  <rect x="215" y="85" width="10" height="10" fill="#111111"/>
-  <rect x="255" y="85" width="10" height="10" fill="#111111"/>
-  <rect x="295" y="85" width="10" height="10" fill="#111111"/>
-  <rect x="555" y="85" width="10" height="10" fill="#111111"/>
-  <rect x="595" y="85" width="10" height="10" fill="#111111"/>
-  <rect x="635" y="85" width="10" height="10" fill="#111111"/>
-  <rect x="675" y="85" width="10" height="10" fill="#111111"/>
+  <rect x="175" y="85" width="10" height="10" fill="#257de0"/>
+  <rect x="215" y="85" width="10" height="10" fill="#257de0"/>
+  <rect x="255" y="85" width="10" height="10" fill="#257de0"/>
+  <rect x="295" y="85" width="10" height="10" fill="#257de0"/>
+  <rect x="555" y="85" width="10" height="10" fill="#257de0"/>
+  <rect x="595" y="85" width="10" height="10" fill="#257de0"/>
+  <rect x="635" y="85" width="10" height="10" fill="#257de0"/>
+  <rect x="675" y="85" width="10" height="10" fill="#257de0"/>
   <line x1="306" y1="90" x2="554" y2="90" stroke="#777777" stroke-width="1" stroke-dasharray="5 4"/>
   <text x="430" y="108" text-anchor="middle" font-size="10.5" font-style="italic" fill="#444444">silence: nothing received</text>
   <path d="M300,70 V64 H560 V70" fill="none" stroke="#333333" stroke-width="1.2"/>
@@ -1392,18 +1744,18 @@ footer { font-size: 13.5px; color: var(--muted); }
   <text x="20" y="254" text-anchor="start" font-size="12" font-weight="bold" fill="#111111">Frozen position</text>
   <text x="20" y="269" text-anchor="start" font-size="10.5" fill="#444444">still heard, position not advancing</text>
   <line x1="150" y1="250" x2="720" y2="250" stroke="#bbbbbb" stroke-width="1"/>
-  <rect x="175" y="245" width="10" height="10" fill="#111111"/>
-  <rect x="215" y="245" width="10" height="10" fill="#111111"/>
-  <rect x="395" y="245" width="10" height="10" fill="#9a9a9a" stroke="#333333" stroke-width="1"/>
-  <rect x="435" y="245" width="10" height="10" fill="#9a9a9a" stroke="#333333" stroke-width="1"/>
-  <rect x="475" y="245" width="10" height="10" fill="#9a9a9a" stroke="#333333" stroke-width="1"/>
-  <rect x="515" y="245" width="10" height="10" fill="#9a9a9a" stroke="#333333" stroke-width="1"/>
-  <rect x="555" y="245" width="10" height="10" fill="#9a9a9a" stroke="#333333" stroke-width="1"/>
-  <rect x="595" y="245" width="10" height="10" fill="#9a9a9a" stroke="#333333" stroke-width="1"/>
-  <rect x="645" y="245" width="10" height="10" fill="#111111"/>
-  <rect x="685" y="245" width="10" height="10" fill="#111111"/>
-  <rect x="300" y="245" width="10" height="10" fill="#ffffff" stroke="#555555" stroke-width="1.2"/>
-  <rect x="345" y="245" width="10" height="10" fill="#ffffff" stroke="#555555" stroke-width="1.2"/>
+  <rect x="175" y="245" width="10" height="10" fill="#257de0"/>
+  <rect x="215" y="245" width="10" height="10" fill="#257de0"/>
+  <rect x="395" y="245" width="10" height="10" fill="#f47230"/>
+  <rect x="435" y="245" width="10" height="10" fill="#f47230"/>
+  <rect x="475" y="245" width="10" height="10" fill="#f47230"/>
+  <rect x="515" y="245" width="10" height="10" fill="#f47230"/>
+  <rect x="555" y="245" width="10" height="10" fill="#f47230"/>
+  <rect x="595" y="245" width="10" height="10" fill="#f47230"/>
+  <rect x="645" y="245" width="10" height="10" fill="#257de0"/>
+  <rect x="685" y="245" width="10" height="10" fill="#257de0"/>
+  <rect x="300" y="245" width="10" height="10" fill="#ffffff" stroke="#f47230" stroke-width="1.2"/>
+  <rect x="345" y="245" width="10" height="10" fill="#ffffff" stroke="#f47230" stroke-width="1.2"/>
   <circle cx="260" cy="250" r="7" fill="#ffffff" stroke="#111111" stroke-width="1.4" stroke-dasharray="3 2"/>
   <path d="M260,262 V326 H266" fill="none" stroke="#777777" stroke-width="1"/>
   <text x="270" y="330" text-anchor="start" font-size="10.5" font-style="italic" fill="#444444">old citation: the reconstructed start, where nothing was stored</text>
@@ -1414,11 +1766,11 @@ footer { font-size: 13.5px; color: var(--muted); }
   <path d="M400,284 L400,260" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah53)"/>
   <path d="M600,284 L600,260" fill="none" stroke="#333333" stroke-width="1.2" marker-end="url(#ah53)"/>
   <text x="500" y="300" text-anchor="middle" font-size="10.5" fill="#444444">cited now: the first and last stale reports read</text>
-  <rect x="20" y="358" width="10" height="10" fill="#111111"/>
+  <rect x="20" y="358" width="10" height="10" fill="#257de0"/>
   <text x="36" y="368" text-anchor="start" font-size="10.5" fill="#444444">report, position fresh</text>
-  <rect x="190" y="358" width="10" height="10" fill="#9a9a9a" stroke="#333333" stroke-width="1"/>
+  <rect x="190" y="358" width="10" height="10" fill="#f47230"/>
   <text x="206" y="368" text-anchor="start" font-size="10.5" fill="#444444">position stale past 100 s, contact fresh</text>
-  <rect x="460" y="358" width="10" height="10" fill="#ffffff" stroke="#555555" stroke-width="1.2"/>
+  <rect x="460" y="358" width="10" height="10" fill="#ffffff" stroke="#f47230" stroke-width="1.2"/>
   <text x="476" y="368" text-anchor="start" font-size="10.5" fill="#444444">position stopped, not yet past 100 s</text>
 </svg>
         <figcaption class="cap" id="c53"><b>Figure 5.3:</b> What a track finding concludes and what it cites. For a gap in reporting the window's two ends are stored reports, so the window and the citation coincide. For a frozen position the window starts when the position was last fresh, worked out from the staleness the first stale report declares, an instant at which nothing was stored. Citations used to point there and found nothing; they now point at the first and last reports the rule read. Source: author.</figcaption>
@@ -1620,7 +1972,7 @@ footer { font-size: 13.5px; color: var(--muted); }
 <tr><td class="work">Corrupted, total</td><td>164</td><td style="background:#e3eefb"><b>164</b></td><td>None missed</td></tr>
 </tbody></table></div>
       </div>
-      <p class="note">From <code>grounding_catch_rate.log</code>, run on a development batch of 41 bundles, not the scored corpus. One case could not be exercised: no bundle in the corpus carries a superseded claim, so that refusal is proved only by unit tests. The check confirms a citation exists; it cannot tell whether the sentence about it is true.</p>
+      <p class="note">From <code>grounding_catch_rate.log</code>, run on a development batch of 41 bundles, not the scored campaign. One case could not be exercised: no bundle in the evaluation set carries a superseded claim, so that refusal is proved only by unit tests. The check confirms a citation exists; it cannot tell whether the sentence about it is true.</p>
       <p class="flash" aria-live="polite" data-flash="t63"></p>
     </article>
     <article class="plate" id="table-6-4">
@@ -1680,14 +2032,14 @@ footer { font-size: 13.5px; color: var(--muted); }
         <div class="tscroll"><table class="acad wide grid" id="t66">
 <thead><tr><th>Dimension</th><th>First marker</th><th>Second marker</th><th>Averaged</th><th>Same direction?</th></tr></thead>
 <tbody>
-<tr><td class="work">Evidence use</td><td style="background:#e3eefb">+0.60</td><td style="background:#e3eefb">+1.40</td><td style="background:#e3eefb"><b>+1.00</b></td><td>Yes</td></tr>
-<tr><td class="work">Overall usefulness</td><td style="background:#e3eefb">+1.30</td><td style="background:#e3eefb">+1.10</td><td style="background:#e3eefb"><b>+1.20</b></td><td>Yes</td></tr>
-<tr><td class="work">Uncertainty</td><td style="background:#e3eefb">+1.20</td><td style="background:#e3eefb">+0.10</td><td style="background:#e3eefb"><b>+0.65</b></td><td>Yes, only just</td></tr>
-<tr><td class="work">Recommended action</td><td style="background:#e3eefb">+1.00</td><td style="background:#e3eefb">+0.10</td><td style="background:#e3eefb"><b>+0.55</b></td><td>Yes, only just</td></tr>
-<tr><td class="work">Alternative explanations</td><td style="background:#e3eefb">+1.10</td><td style="background:#fde7dc">−0.80</td><td style="background:#e3eefb"><b>+0.15</b></td><td>No</td></tr>
+<tr><td class="work">Evidence use</td><td style="background:#ece8fc">+0.60</td><td style="background:#ece8fc">+1.40</td><td style="background:#ece8fc"><b>+1.00</b></td><td>Yes</td></tr>
+<tr><td class="work">Overall usefulness</td><td style="background:#ece8fc">+1.30</td><td style="background:#ece8fc">+1.10</td><td style="background:#ece8fc"><b>+1.20</b></td><td>Yes</td></tr>
+<tr><td class="work">Uncertainty</td><td style="background:#ece8fc">+1.20</td><td style="background:#ece8fc">+0.10</td><td style="background:#ece8fc"><b>+0.65</b></td><td>Yes, only just</td></tr>
+<tr><td class="work">Recommended action</td><td style="background:#ece8fc">+1.00</td><td style="background:#ece8fc">+0.10</td><td style="background:#ece8fc"><b>+0.55</b></td><td>Yes, only just</td></tr>
+<tr><td class="work">Alternative explanations</td><td style="background:#ece8fc">+1.10</td><td style="background:#e3eefb">−0.80</td><td style="background:#ece8fc"><b>+0.15</b></td><td>No</td></tr>
 </tbody></table></div>
       </div>
-      <p class="note">Points on the five-point scale, ten packages, scores as first given; the planned discussion of widely separated scores was not held. Blue cells favour the AI model, orange the template. The defensible claim is the direction on evidence use and overall usefulness, not the size.</p>
+      <p class="note">Points on the five-point scale, ten packages, scores as first given; the planned discussion of widely separated scores was not held. Violet cells favour the AI model, blue the template. The defensible claim is the direction on evidence use and overall usefulness, not the size.</p>
       <p class="flash" aria-live="polite" data-flash="t66"></p>
     </article>
   </section>
@@ -1703,7 +2055,7 @@ footer { font-size: 13.5px; color: var(--muted); }
         <div class="actions"><button type="button" data-copy-svg="fc1">Copy SVG</button><button type="button" data-copy-cap="cc1" data-flash="fc1">Copy caption</button></div>
       </div>
       <figure class="sheet" id="fc1">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 677" width="760" height="677" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Map of the Netherlands, Belgium, Luxembourg, western Germany and north-eastern France. A rectangle marks the corpus box from 49 to 54 degrees north and 3 to 11 degrees east. Seven receivers are marked inside it: Schiphol, Rotterdam and Lelystad in the west of the Netherlands, Eindhoven in the south, and Weeze, Dusseldorf and Koln-Bonn across the German border.">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 677" width="760" height="677" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Map of the Netherlands, Belgium, Luxembourg, western Germany and north-eastern France. A rectangle marks the study area from 49 to 54 degrees north and 3 to 11 degrees east. Seven receivers are marked inside it: Schiphol, Rotterdam and Lelystad in the west of the Netherlands, Eindhoven in the south, and Weeze, Dusseldorf and Koln-Bonn across the German border.">
   <defs>
     <marker id="ahc1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
@@ -1747,41 +2099,41 @@ footer { font-size: 13.5px; color: var(--muted); }
   <line x1="75" y1="81.8" x2="80" y2="81.8" stroke="#333333" stroke-width="1"/>
   <text x="71" y="85.3" text-anchor="end" font-size="10" fill="#444444">54°N</text>
   <rect x="80" y="24" width="600" height="597.6" fill="none" stroke="#333333" stroke-width="1"/>
-  <rect x="140.0" y="81.8" width="480.0" height="481.9" fill="none" stroke="#111111" stroke-width="1.8"/>
-  <rect x="388.0" y="89.8" width="224" height="34" fill="#ffffff" stroke="#111111" stroke-width="1"/>
-  <text x="500" y="104.8" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Corpus box: 49 to 54°N, 3 to 11°E</text>
+  <rect x="140.0" y="81.8" width="480.0" height="481.9" fill="none" stroke="#257de0" stroke-width="2"/>
+  <rect x="388.0" y="89.8" width="224" height="34" fill="#ffffff" stroke="#257de0" stroke-width="1"/>
+  <text x="500" y="104.8" text-anchor="middle" font-size="11" font-weight="bold" fill="#111111">Study area: 49 to 54°N, 3 to 11°E</text>
   <text x="500" y="117.8" text-anchor="middle" font-size="10" fill="#444444">one replayed hour of aircraft reports</text>
   <rect x="156.7" y="237.7" width="84.4" height="14" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="246.1" cy="244.7" r="4.5" fill="#111111" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="246.1" cy="244.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
   <text x="238.1" y="248.7" text-anchor="end" font-size="10.5" font-weight="bold" fill="#111111">RF-01 Schiphol</text>
   <rect x="131.2" y="271.8" width="90.0" height="14" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="226.2" cy="278.8" r="4.5" fill="#111111" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="226.2" cy="278.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
   <text x="218.2" y="282.8" text-anchor="end" font-size="10.5" font-weight="bold" fill="#111111">RF-02 Rotterdam</text>
   <rect x="296.6" y="223.2" width="84.4" height="14" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="291.6" cy="230.2" r="4.5" fill="#111111" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="291.6" cy="230.2" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
   <text x="299.6" y="234.2" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">RF-03 Lelystad</text>
   <rect x="187.5" y="328.6" width="90.0" height="14" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="282.5" cy="327.6" r="4.5" fill="#111111" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="282.5" cy="327.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
   <text x="274.5" y="339.6" text-anchor="end" font-size="10.5" font-weight="bold" fill="#111111">RF-04 Eindhoven</text>
   <rect x="333.5" y="296.9" width="67.6" height="14" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="328.5" cy="312.9" r="4.5" fill="#111111" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="328.5" cy="312.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
   <text x="336.5" y="307.9" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">RF-05 Weeze</text>
   <rect x="371.0" y="336.1" width="95.6" height="14" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="366.0" cy="343.1" r="4.5" fill="#111111" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="366.0" cy="343.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
   <text x="374" y="347.1" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">RF-06 Dusseldorf</text>
   <rect x="393.6" y="376.9" width="90.0" height="14" fill="#ffffff" fill-opacity="0.85"/>
-  <circle cx="388.6" cy="383.9" r="4.5" fill="#111111" stroke="#ffffff" stroke-width="1"/>
+  <circle cx="388.6" cy="383.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="1"/>
   <text x="396.6" y="387.9" text-anchor="start" font-size="10.5" font-weight="bold" fill="#111111">RF-07 Koln-Bonn</text>
   <rect x="567.4" y="583.6" width="106.6" height="30" fill="#ffffff" fill-opacity="0.9"/>
   <path d="M577.4,599.5763108306643 v4 h86.6 v-4" fill="none" stroke="#111111" stroke-width="1.2"/>
   <text x="620.7" y="595.576" text-anchor="middle" font-size="10" fill="#111111">100 km</text>
-  <circle cx="86" cy="659.5763108306643" r="4.5" fill="#111111"/>
+  <circle cx="86" cy="659.5763108306643" r="4.5" fill="#257de0"/>
   <text x="96" y="663.576" text-anchor="start" font-size="10.5" fill="#444444">synthetic receiver</text>
-  <rect x="210" y="653.5763108306643" width="20" height="12" fill="none" stroke="#111111" stroke-width="1.8"/>
+  <rect x="210" y="653.5763108306643" width="20" height="12" fill="none" stroke="#257de0" stroke-width="1.8"/>
   <text x="236" y="663.576" text-anchor="start" font-size="10.5" fill="#444444">extent of the replayed aircraft data</text>
   <text x="680" y="663.576" text-anchor="end" font-size="10" font-style="italic" fill="#444444">North up. Boundaries: Natural Earth.</text>
 </svg>
-        <figcaption class="cap" id="cc1"><b>Figure C.1:</b> The corpus box and the synthetic receiver network. The aircraft data is one replayed hour of reports from inside the box; the seven receivers are placed inside it, in the Netherlands and western Germany. Source: author; boundaries from Natural Earth.</figcaption>
+        <figcaption class="cap" id="cc1"><b>Figure C.1:</b> The study area and the synthetic receiver network. The aircraft data is one replayed hour of reports from inside the area; the seven receivers are placed inside it, in the Netherlands and western Germany. Source: author; boundaries from Natural Earth.</figcaption>
       </figure>
       <p class="note">Exported to <code>docs/thesis_figures/fig-c-1.png</code> and <code>fig-c-1.svg</code>. Receiver positions are from <code>rf_layout.json</code>. Coastlines and borders are Natural Earth, which is public domain; no aircraft data is plotted.</p>
       <p class="flash" aria-live="polite" data-flash="fc1"></p>
@@ -2034,14 +2386,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="345" y="122" width="9" height="20" fill="#f1f1f1" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="354" y="122" width="9" height="20" fill="#eaeaea" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="363" y="122" width="9" height="20" fill="#f4f4f4" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="372" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="381" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="390" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="399" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="408" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="417" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="426" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="435" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="372" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="381" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="390" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="399" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="408" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="417" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="426" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="435" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="444" y="122" width="9" height="20" fill="#dcdcdc" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="453" y="122" width="9" height="20" fill="#e7e7e7" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="462" y="122" width="9" height="20" fill="#eeeeee" stroke="#c4c4c4" stroke-width="0.5"/>
@@ -2056,14 +2408,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="345" y="142" width="9" height="20" fill="#d8d8d8" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="354" y="142" width="9" height="20" fill="#eeeeee" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="363" y="142" width="9" height="20" fill="#dddddd" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="372" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="381" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="390" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="399" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="408" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="417" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="426" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="435" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="372" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="381" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="390" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="399" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="408" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="417" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="426" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="435" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="444" y="142" width="9" height="20" fill="#dedede" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="453" y="142" width="9" height="20" fill="#f7f7f7" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="462" y="142" width="9" height="20" fill="#efefef" stroke="#c4c4c4" stroke-width="0.5"/>
@@ -2078,14 +2430,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="345" y="162" width="9" height="20" fill="#e2e2e2" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="354" y="162" width="9" height="20" fill="#f3f3f3" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="363" y="162" width="9" height="20" fill="#ededed" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="372" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="381" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="390" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="399" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="408" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="417" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="426" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="435" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="372" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="381" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="390" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="399" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="408" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="417" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="426" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="435" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="444" y="162" width="9" height="20" fill="#e4e4e4" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="453" y="162" width="9" height="20" fill="#e4e4e4" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="462" y="162" width="9" height="20" fill="#f3f3f3" stroke="#c4c4c4" stroke-width="0.5"/>
@@ -2193,14 +2545,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="575" y="122" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="584" y="122" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="593" y="122" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="602" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="611" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="620" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="629" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="638" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="647" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="656" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="665" y="122" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="602" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="611" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="620" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="629" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="638" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="647" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="656" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="665" y="122" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="674" y="122" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="683" y="122" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="692" y="122" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
@@ -2215,14 +2567,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="575" y="142" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="584" y="142" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="593" y="142" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="602" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="611" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="620" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="629" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="638" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="647" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="656" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="665" y="142" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="602" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="611" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="620" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="629" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="638" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="647" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="656" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="665" y="142" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="674" y="142" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="683" y="142" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="692" y="142" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
@@ -2237,14 +2589,14 @@ footer { font-size: 13.5px; color: var(--muted); }
   <rect x="575" y="162" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="584" y="162" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="593" y="162" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="602" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="611" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="620" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="629" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="638" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="647" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="656" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
-  <rect x="665" y="162" width="9" height="20" fill="#4a4a4a" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="602" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="611" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="620" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="629" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="638" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="647" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="656" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
+  <rect x="665" y="162" width="9" height="20" fill="#f47230" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="674" y="162" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="683" y="162" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
   <rect x="692" y="162" width="9" height="20" fill="#ffffff" stroke="#c4c4c4" stroke-width="0.5"/>
@@ -2311,9 +2663,15 @@ footer { font-size: 13.5px; color: var(--muted); }
         <table class="list">
           <thead><tr><th scope="col">No.</th><th scope="col">Figure or table</th><th scope="col">Where it is cited</th><th scope="col">Comes from</th><th scope="col">Status</th></tr></thead>
           <tbody id="regbody">
+<tr class="chrow"><th colspan="5" scope="colgroup">Chapter 1 · Introduction</th></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#figure-1-1">Figure 1.1</a></td><td>One change, three explanations: what each feed shows under each cause</td><td>1.1</td><td class="src">New for the thesis</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-1-1">Table 1.1</a></td><td>Research questions, what was measured, where built and answered</td><td>1.2</td><td class="src">Project scope</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr class="chrow"><th colspan="5" scope="colgroup">Chapter 2 · Literature review</th></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-2-1">Figure 2.1</a></td><td>EM Fusion&#x27;s pipeline mapped to Endsley&#x27;s levels of situation awareness and the JDL fusion levels</td><td>2.1 (introduce), 2.6 (return)</td><td class="src">New for the thesis</td><td><span class="chip drawn">Drawn</span></td></tr>
-<tr data-status="draft"><td class="rnum"><a href="#table-2-1">Table 2.1</a></td><td>How representative prior work covers the concerns EM Fusion combines</td><td>2.6</td><td class="src">New for the thesis</td><td><span class="chip draft">Draft</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-2-1">Table 2.1</a></td><td>The four categories of data quality (Wang and Strong, 1996)</td><td>2.3</td><td class="src">Author&#x27;s draft, corrected</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-2-2">Table 2.2</a></td><td>Early, late and hybrid fusion compared</td><td>2.3</td><td class="src">New for the thesis</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#table-2-3">Table 2.3</a></td><td>Fixed rules and learned models on five criteria</td><td>2.4</td><td class="src">New for the thesis</td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="draft"><td class="rnum"><a href="#table-2-4">Table 2.4</a></td><td>How representative prior work covers the concerns EM Fusion combines</td><td>2.6</td><td class="src">New for the thesis</td><td><span class="chip draft">Draft</span></td></tr>
 <tr class="chrow"><th colspan="5" scope="colgroup">Chapter 3 · Requirements and methodology</th></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#table-3-1">Table 3.1</a></td><td>The requirements by group, with one representative requirement from each</td><td>3.2 Requirements</td><td class="src">docs/requirements.md</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="draft"><td class="rnum"><a href="#table-3-2">Table 3.2</a></td><td>Evaluation design for each research question</td><td>3.3 Evaluation design</td><td class="src">New for the thesis, from research_scope.md, scoring_rubric.md and evaluation_harness.md</td><td><span class="chip draft">Draft</span></td></tr>
@@ -2347,7 +2705,7 @@ footer { font-size: 13.5px; color: var(--muted); }
 <tr data-status="drawn"><td class="rnum"><a href="#table-6-5">Table 6.5</a></td><td>Marker agreement (weighted kappa) by dimension</td><td>6.4 RQ3</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#table-6-6">Table 6.6</a></td><td>AI model minus template, per marker, on the same ten packages</td><td>6.4 RQ3</td><td class="src">Measurement logs</td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr class="chrow"><th colspan="5" scope="colgroup">Appendix C · Figures moved out of Chapter 4 (letter provisional)</th></tr>
-<tr data-status="drawn"><td class="rnum"><a href="#figure-c-1">Figure C.1</a></td><td>The corpus bounding box and the seven-receiver network</td><td>Cited from 4.4</td><td class="src"><a href="https://claude.ai/artifact/EWBjmeDNmZzAVK6FaMFXph#data">Interactive report, Figure 2; Progress note, &#x27;Where the data comes from&#x27;</a></td><td><span class="chip drawn">Drawn</span></td></tr>
+<tr data-status="drawn"><td class="rnum"><a href="#figure-c-1">Figure C.1</a></td><td>The study area and the seven-receiver network</td><td>Cited from 4.4</td><td class="src"><a href="https://claude.ai/artifact/EWBjmeDNmZzAVK6FaMFXph#data">Interactive report, Figure 2; Progress note, &#x27;Where the data comes from&#x27;</a></td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="drawn"><td class="rnum"><a href="#figure-c-2">Figure C.2</a></td><td>A quiet run and a staged run from one seed; their difference is the answer key</td><td>Cited from 4.4</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;What a run is actually made of&#x27;</a></td><td><span class="chip drawn">Drawn</span></td></tr>
 <tr data-status="todo"><td class="rnum">Figure C.3</td><td>Values computed from their own address versus values drawn in sequence</td><td>Cited from 4.4</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;Where an invented number comes from&#x27;</a></td><td><span class="chip todo">Appendix candidate</span></td></tr>
 <tr data-status="todo"><td class="rnum">Figure C.4</td><td>Two aircraft disruptions: reports stop versus position freezes</td><td>Cited from 4.4</td><td class="src"><a href="https://claude.ai/artifact/HmCcZVKLESSu2RQovX2gYq">Progress note, &#x27;Two ways for an aircraft to go wrong&#x27;</a></td><td><span class="chip todo">Appendix candidate</span></td></tr>
@@ -2358,7 +2716,7 @@ footer { font-size: 13.5px; color: var(--muted); }
     </div>
   </section>
 
-  <footer>Last updated 28 November 2026. Numbering will be revised once each chapter's order of figures is fixed.</footer>
+  <footer>Last updated 13 December 2026. Numbering will be revised once each chapter's order of figures is fixed.</footer>
 </div>
 
 <script>
